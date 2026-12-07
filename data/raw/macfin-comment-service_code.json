@@ -23,7 +23,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 2955,
+  "laborHours": 3219,
   "reuseFrequency": {
     "forks": 0,
     "clones": 25
@@ -53,8 +53,8 @@
   "partners": [],
   "date": {
     "created": "2023-08-28T20:44:07Z",
-    "lastModified": "2026-08-31T22:56:47Z",
-    "metadataLastUpdated": "2026-11-01T00:40:28.035Z"
+    "lastModified": "2026-11-09T18:46:51Z",
+    "metadataLastUpdated": "2026-12-01T00:48:08.851Z"
   },
   "tags": [
     "budget-app",

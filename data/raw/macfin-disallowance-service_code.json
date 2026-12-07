@@ -23,7 +23,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 5812,
+  "laborHours": 5813,
   "reuseFrequency": {
     "forks": 0,
     "clones": 25
@@ -55,8 +55,8 @@
   "partners": [],
   "date": {
     "created": "2024-07-30T18:17:56Z",
-    "lastModified": "2026-10-13T19:23:29Z",
-    "metadataLastUpdated": "2026-11-01T00:22:56.800Z"
+    "lastModified": "2026-11-03T17:39:30Z",
+    "metadataLastUpdated": "2026-12-02T13:45:59.948Z"
   },
   "tags": [
     "budget",

@@ -3,6 +3,7 @@
   "version": "0.0.0",
   "description": "This repository contains AI enablement tooling, configurations, and resources for the MAC-DC DataConnect platform.",
   "longDescription": "",
+  "status": "",
   "permissions": {
     "licenses": [
       {
@@ -15,13 +16,14 @@
   },
   "organization": "Centers for Medicare & Medicaid Services",
   "repositoryURL": "https://github.com/Enterprise-CMCS/macdc-ai-enablement",
+  "repositoryHost": "github.com/Enterprise-CMCS",
   "repositoryVisibility": "private",
   "homepageURL": "",
   "downloadURL": "",
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 10313,
+  "laborHours": 10337,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
@@ -33,6 +35,7 @@
     "security-compliance",
     "data-analytics"
   ],
+  "softwareType": "",
   "languages": [
     "Python",
     "Shell",
@@ -48,8 +51,8 @@
   "partners": [],
   "date": {
     "created": "2026-08-18T13:00:42Z",
-    "lastModified": "2026-10-23T13:57:03Z",
-    "metadataLastUpdated": "2026-11-01T00:21:43.473Z"
+    "lastModified": "2026-11-17T19:43:50Z",
+    "metadataLastUpdated": "2026-12-01T00:26:09.107Z"
   },
   "tags": [
     "AWS",
@@ -63,7 +66,9 @@
   "feedbackMechanism": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/issues",
   "AIUseCaseID": "0",
   "localisation": false,
+  "repositoryType": "",
   "userInput": false,
+  "fismaLevel": "",
   "group": "",
   "projects": [
     "DataConnect"

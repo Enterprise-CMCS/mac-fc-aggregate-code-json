@@ -23,7 +23,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 10425,
+  "laborHours": 10483,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
@@ -55,8 +55,8 @@
   "partners": [],
   "date": {
     "created": "2022-04-27T16:28:46Z",
-    "lastModified": "2026-10-29T18:19:44Z",
-    "metadataLastUpdated": "2026-11-01T00:31:19.034Z"
+    "lastModified": "2026-11-12T15:44:51Z",
+    "metadataLastUpdated": "2026-12-01T00:38:12.120Z"
   },
   "tags": [
     "dataconnect"

@@ -19,7 +19,7 @@
   "repositoryHost": "github.com/CMS-Enterprise",
   "repositoryVisibility": "private",
   "vcs": "git",
-  "laborHours": 9317,
+  "laborHours": 9319,
   "reuseFrequency": {
     "forks": 0
   },
@@ -39,8 +39,8 @@
   "contractNumber": "75FCMC20F0002:75FCMC20F0002",
   "date": {
     "created": "2025-03-17T16:49:53Z",
-    "lastModified": "2026-10-21T13:53:32Z",
-    "metaDataLastUpdated": "2026-11-01T00:40:01.739Z"
+    "lastModified": "2026-11-11T17:16:47Z",
+    "metaDataLastUpdated": "2026-12-01T00:47:32.964Z"
   },
   "tags": [
     "Medicaid",

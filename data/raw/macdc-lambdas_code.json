@@ -23,7 +23,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 7685,
+  "laborHours": 7805,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
@@ -52,8 +52,8 @@
   "partners": [],
   "date": {
     "created": "2023-02-15T21:50:19Z",
-    "lastModified": "2026-10-26T16:35:55Z",
-    "metadataLastUpdated": "2026-11-01T00:37:38.532Z"
+    "lastModified": "2026-11-09T19:44:28Z",
+    "metadataLastUpdated": "2026-12-01T00:46:34.195Z"
   },
   "tags": [
     "AWS",

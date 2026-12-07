@@ -1,6 +1,6 @@
 {
   "name": "macdc-etl",
-  "version": "",
+  "version": "1.410.0",
   "description": "This repository maintains the source code for DataConnect's extract-transform-load operations, including data transformation modules, pipeline definitions, and associated orchestration processes.",
   "longDescription": "This repository is where DataConnect is putting all of its ETL code and processes.",
   "status": "Production",
@@ -23,7 +23,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 20437,
+  "laborHours": 20470,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
@@ -52,8 +52,8 @@
   "partners": [],
   "date": {
     "created": "2023-01-26T18:37:29Z",
-    "lastModified": "2026-10-30T13:06:36Z",
-    "metadataLastUpdated": "2026-11-01T00:30:54.152Z"
+    "lastModified": "2026-11-10T15:34:44Z",
+    "metadataLastUpdated": "2026-12-01T00:37:04.934Z"
   },
   "tags": [
     "AWS",

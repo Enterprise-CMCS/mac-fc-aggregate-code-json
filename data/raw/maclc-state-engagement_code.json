@@ -1,6 +1,8 @@
 {
   "name": "maclc-state-engagement",
+  "version": "",
   "description": "Automation scripts and utilities to support state engagement workstreams under MACLC",
+  "longDescription": "",
   "status": "Development",
   "permissions": {
     "licenses": [
@@ -15,22 +17,34 @@
   },
   "organization": "CMCS/CAHPG",
   "repositoryURL": "https://github.com/Enterprise-CMCS/maclc-state-engagement",
+  "repositoryHost": "github",
   "repositoryVisibility": "private",
+  "homepageURL": "",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 0,
+  "laborHours": 943,
   "reuseFrequency": {
-    "forks": 0
+    "forks": 0,
+    "clones": 0
   },
-  "languages": [
-    "Python"
-  ],
+  "platforms": [],
+  "categories": [],
+  "softwareType": "",
+  "languages": [],
   "maintenance": "contract",
   "contractNumber": [
     "75FCMC19D0091/75FCMC23F0001"
   ],
   "SBOM": "None",
+  "relatedCode": [],
+  "reusedCode": [],
+  "partners": [],
   "date": {
-    "created": "2026-10-06T00:00:00-04:00"
+    "created": "2026-10-06T15:25:09Z",
+    "lastModified": "2026-11-04T16:49:56Z",
+    "metadataLastUpdated": "2026-12-01T00:42:03.728Z"
   },
   "tags": [
     "Medicaid",
@@ -41,5 +55,15 @@
     "name": "Benjamin Schneedecker"
   },
   "feedbackMechanism": "https://github.com/Enterprise-CMCS/maclc-state-engagement/issues",
-  "AIUseCaseID": "0"
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "",
+  "userInput": false,
+  "fismaLevel": "",
+  "group": "",
+  "projects": [],
+  "systems": [],
+  "subsetInHealthcare": [],
+  "userType": [],
+  "maturityModelTier": 0
 }

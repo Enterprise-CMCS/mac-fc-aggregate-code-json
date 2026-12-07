@@ -1,0 +1,79 @@
+{
+  "name": "mac-fc-etc",
+  "description": "Tools that support the MACBIS program.",
+  "longDescription": "This repo contains independent tools that support the MACBIS program. Each app has its own top-level directory.",
+  "status": "Production",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "None",
+        "URL": "none"
+      }
+    ],
+    "usageType": "governmentWideReuse",
+    "exemptionText": ""
+  },
+  "organization": "Centers for Medicare & Medicaid Services",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/mac-fc-etc",
+  "projectURL": "",
+  "repositoryHost": "github.com/Enterprise-CMCS",
+  "repositoryVisibility": "private",
+  "vcs": "git",
+  "laborHours": 6324,
+  "reuseFrequency": {
+    "forks": 790
+  },
+  "platforms": [
+    "linux"
+  ],
+  "categories": [
+    "billing-and-invoicing",
+    "it-development"
+  ],
+  "softwareType": "standalone/backend",
+  "languages": [
+    "Go",
+    "HCL",
+    "Shell"
+  ],
+  "maintenance": "contract",
+  "contractNumber": "47QTCA21D00AC",
+  "date": {
+    "created": "2021-08-11T14:17:29Z",
+    "lastModified": "2026-10-29T17:49:06Z",
+    "metaDataLastUpdated": "2026-11-01T00:39:16.344Z"
+  },
+  "tags": [
+    "cost-analysis",
+    "github-actions-minutes",
+    "alerter",
+    "code-json-lambda"
+  ],
+  "contact": {
+    "email": "cms-macfc@corbalt.com",
+    "name": "Corbalt"
+  },
+  "feedbackMechanisms": [
+    "https://github.com/Enterprise-CMCS/mac-fc-etc/issues"
+  ],
+  "localisation": false,
+  "repositoryType": "tools",
+  "userInput": false,
+  "fismaLevel": "Moderate",
+  "group": "CMCS/DSG",
+  "projects": [
+    "MACBIS Cost Analysis Dashboard",
+    "MACBIS Alerter",
+    "MACBIS GitHub Actions Minutes",
+    "MACBIS code.json lambda"
+  ],
+  "systems": [],
+  "upstream": [],
+  "subsetInHealthcare": [
+    "Medicaid"
+  ],
+  "userType": [
+    "Government"
+  ],
+  "maturityModelTier": 2
+}

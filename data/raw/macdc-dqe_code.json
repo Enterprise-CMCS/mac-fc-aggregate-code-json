@@ -1,6 +1,6 @@
 {
   "name": "macdc-dqe",
-  "version": "",
+  "version": "108.0",
   "description": "Python Adaptive Library Engineering Toolkit",
   "longDescription": "Python Adaptive Library Engineering Toolkit. The DataConnect Query Engine was created to aid users in creating curated data ready for analysis. The Query Engine allows users to quickly and easily use existing modules to create custom queries and create meaningful datasets that can power analyses and dashboards.",
   "status": "Production",
@@ -52,8 +52,8 @@
   "partners": [],
   "date": {
     "created": "2021-11-15T17:21:09Z",
-    "lastModified": "2026-10-20T13:33:29Z",
-    "metadataLastUpdated": "2026-11-01T00:02:53.712Z"
+    "lastModified": "2026-11-04T19:15:51Z",
+    "metadataLastUpdated": "2026-12-01T00:04:37.325Z"
   },
   "tags": [
     "dqe"
