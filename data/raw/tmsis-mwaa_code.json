@@ -23,7 +23,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 10410,
+  "laborHours": 11340,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
@@ -46,8 +46,8 @@
   "partners": [],
   "date": {
     "created": "2025-05-22T15:50:32Z",
-    "lastModified": "2026-10-29T00:58:48Z",
-    "metadataLastUpdated": "2026-11-01T00:32:33.641Z"
+    "lastModified": "2026-11-11T02:46:12Z",
+    "metadataLastUpdated": "2026-12-01T00:37:44.819Z"
   },
   "tags": [],
   "contact": {

@@ -1,0 +1,89 @@
+{
+  "name": "tmsis-dataguide",
+  "version": "",
+  "description": "Operations Dashboard Dataguide supported by Wagtail, includes the web component for authoring, editing, and reviewing dataguide content.",
+  "longDescription": "Wagtail CMS centralizes TMSIS Data Guide content from multiple sources. Editors manage content via an admin portal. Uses Wagtail Bakery & Django Bakery to generate and publish static sites to S3. Data Guide V3 and V4 are maintained in separate folders; updates must be applied to both as needed.",
+  "status": "Production",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "None",
+        "URL": "https://github.com/Enterprise-CMCS/tmsis-dataguide/blob/main/README.md"
+      }
+    ],
+    "usageType": "governmentWideReuse",
+    "exemptionText": ""
+  },
+  "organization": "Centers for Medicare & Medicaid Services",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-dataguide",
+  "repositoryHost": "github.com/CMS-Enterprise",
+  "repositoryVisibility": "private",
+  "homepageURL": "",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
+  "vcs": "git",
+  "laborHours": 24266,
+  "reuseFrequency": {
+    "forks": 0,
+    "clones": 0
+  },
+  "platforms": [
+    "mac",
+    "linux",
+    "other"
+  ],
+  "categories": [
+    "cloud-management"
+  ],
+  "softwareType": "standalone/web",
+  "languages": [
+    "JavaScript",
+    "Python",
+    "HTML",
+    "HCL",
+    "CSS",
+    "Shell",
+    "Dockerfile",
+    "SCSS"
+  ],
+  "maintenance": "contract",
+  "contractNumber": [
+    "47QTCA19D00KH: 75FCMC22F0123"
+  ],
+  "SBOM": "https://github.com/Enterprise-CMCS/tmsis-dataguide/network/dependencies",
+  "relatedCode": [],
+  "reusedCode": [],
+  "partners": [],
+  "date": {
+    "created": "2022-02-15T14:44:32Z",
+    "lastModified": "2026-11-12T15:03:57Z",
+    "metadataLastUpdated": "2026-12-01T00:39:55.974Z"
+  },
+  "tags": [
+    "tmsis"
+  ],
+  "contact": {
+    "email": "cms_IT_service_desk@cms.hhs.gov",
+    "name": ""
+  },
+  "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-dataguide/issues",
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "website",
+  "userInput": true,
+  "fismaLevel": "Low",
+  "group": "CMS",
+  "projects": [
+    "TMSIS"
+  ],
+  "systems": [],
+  "subsetInHealthcare": [
+    "Operational",
+    "Medicaid"
+  ],
+  "userType": [
+    "Government"
+  ],
+  "maturityModelTier": 2
+}

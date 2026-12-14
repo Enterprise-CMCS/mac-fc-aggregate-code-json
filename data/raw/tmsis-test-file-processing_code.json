@@ -19,7 +19,7 @@
   "repositoryHost": "github.com/CMS-Enterprise",
   "repositoryVisibility": "private",
   "vcs": "git",
-  "laborHours": 31571,
+  "laborHours": 34452,
   "reuseFrequency": {
     "forks": 0
   },
@@ -42,8 +42,8 @@
   "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
   "date": {
     "created": "2024-05-07T16:23:38Z",
-    "lastModified": "2026-10-27T19:15:07Z",
-    "metaDataLastUpdated": "2026-11-01T00:25:09.592Z"
+    "lastModified": "2026-11-07T00:50:18Z",
+    "metaDataLastUpdated": "2026-12-01T00:29:35.624Z"
   },
   "tags": [
     "Python",

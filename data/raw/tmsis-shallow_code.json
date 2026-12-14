@@ -1,0 +1,96 @@
+{
+  "name": "tmsis",
+  "version": "2.8.4.2.2",
+  "description": "File processing pipeline, web dashboard and core libraries for the Transformed-Medicaid Statistical Information System (T-MSIS)",
+  "longDescription": "The [Transformed Medicaid Statistical Information} System](https://www.medicaid.gov/medicaid/data-and-systems/macbis/tmsis/index.html) (T-MSIS) receives claims and eligibility data from states via EFT, acknowledges the receipt and reports any errors via Receipt and Control, then kicks off a processing pipeline in Elastic Map Reduce (EMR) if all R+C checks are successful.",
+  "status": "Production",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "None",
+        "URL": "https://github.com/Enterprise-CMCS/tmsis/blob/develop/README.md"
+      }
+    ],
+    "usageType": "governmentWideReuse",
+    "exemptionText": ""
+  },
+  "organization": "Centers for Medicare & Medicaid Services",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis",
+  "repositoryHost": "github.com/CMS-Enterprise",
+  "repositoryVisibility": "private",
+  "homepageURL": "",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
+  "vcs": "git",
+  "laborHours": 91645,
+  "reuseFrequency": {
+    "forks": 0,
+    "clones": 0
+  },
+  "platforms": [
+    "mac",
+    "linux",
+    "other"
+  ],
+  "categories": [
+    "cloud-management"
+  ],
+  "softwareType": "library",
+  "languages": [
+    "HTML",
+    "Java",
+    "Python",
+    "JavaScript",
+    "HCL",
+    "Thrift",
+    "Shell",
+    "Scala",
+    "Groovy",
+    "Dockerfile",
+    "CSS",
+    "Rich Text Format",
+    "Ruby",
+    "SCSS",
+    "Makefile"
+  ],
+  "maintenance": "contract",
+  "contractNumber": [
+    "47QTCA19D00KH: 75FCMC22F0123"
+  ],
+  "SBOM": "https://github.com/Enterprise-CMCS/tmsis/network/dependencies",
+  "relatedCode": [],
+  "reusedCode": [],
+  "partners": [],
+  "date": {
+    "created": "2016-02-13T07:02:20Z",
+    "lastModified": "2026-11-11T15:43:05Z",
+    "metadataLastUpdated": "2026-12-01T00:12:19.362Z"
+  },
+  "tags": [
+    "tmsis"
+  ],
+  "contact": {
+    "email": "cms_IT_service_desk@cms.hhs.gov",
+    "name": ""
+  },
+  "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis/issues",
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "application",
+  "userInput": true,
+  "fismaLevel": "High",
+  "group": "CMS",
+  "projects": [
+    "TMSIS"
+  ],
+  "systems": [],
+  "subsetInHealthcare": [
+    "Operational",
+    "Medicaid"
+  ],
+  "userType": [
+    "Government"
+  ],
+  "maturityModelTier": 4
+}

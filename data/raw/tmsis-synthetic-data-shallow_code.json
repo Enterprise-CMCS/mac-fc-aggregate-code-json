@@ -1,0 +1,71 @@
+{
+  "name": "tmsis-synthetic-data",
+  "version": "",
+  "description": "TMSIS Synthetic Data Generation",
+  "longDescription": "This script generates synthetic data for the TMSIS (Transmittal Medicaid Statistical Information System) database",
+  "status": "",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "CC0-1.0",
+        "URL": ""
+      }
+    ],
+    "usageType": "",
+    "exemptionText": "",
+    "license": [
+      {
+        "name": "",
+        "URL": ""
+      }
+    ]
+  },
+  "organization": "",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-synthetic-data",
+  "repositoryHost": "github",
+  "repositoryVisibility": "private",
+  "homepageURL": "",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
+  "vcs": "git",
+  "laborHours": 2330,
+  "reuseFrequency": {
+    "forks": 0,
+    "clones": 0
+  },
+  "platforms": [],
+  "categories": [],
+  "softwareType": "",
+  "languages": [
+    "Python"
+  ],
+  "maintenance": "",
+  "contractNumber": [],
+  "SBOM": "https://github.com/Enterprise-CMCS/tmsis-synthetic-data/network/dependencies",
+  "relatedCode": [],
+  "reusedCode": [],
+  "partners": [],
+  "date": {
+    "created": "2025-11-26T13:35:41Z",
+    "lastModified": "2026-11-01T06:15:27Z",
+    "metadataLastUpdated": "2026-12-01T00:05:45.765Z"
+  },
+  "tags": [],
+  "contact": {
+    "email": "",
+    "name": ""
+  },
+  "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-synthetic-data/issues",
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "",
+  "userInput": false,
+  "fismaLevel": "",
+  "group": "",
+  "projects": [],
+  "systems": [],
+  "subsetInHealthcare": [],
+  "userType": [],
+  "maturityModelTier": 0
+}

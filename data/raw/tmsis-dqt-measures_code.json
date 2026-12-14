@@ -25,7 +25,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 4818,
+  "laborHours": 4856,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
@@ -53,8 +53,8 @@
   "partners": [],
   "date": {
     "created": "2025-01-23T15:39:51Z",
-    "lastModified": "2026-10-27T13:23:43Z",
-    "metadataLastUpdated": "2026-11-01T00:23:21.231Z"
+    "lastModified": "2026-11-01T06:15:07Z",
+    "metadataLastUpdated": "2026-12-01T00:27:28.023Z"
   },
   "tags": {
     "0": "C#",

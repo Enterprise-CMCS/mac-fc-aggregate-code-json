@@ -23,7 +23,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 91626,
+  "laborHours": 91645,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
@@ -64,8 +64,8 @@
   "partners": [],
   "date": {
     "created": "2016-02-13T07:02:20Z",
-    "lastModified": "2026-10-30T14:28:53Z",
-    "metadataLastUpdated": "2026-11-01T00:12:31.846Z"
+    "lastModified": "2026-11-11T15:43:05Z",
+    "metadataLastUpdated": "2026-12-01T00:12:19.362Z"
   },
   "tags": [
     "tmsis"

@@ -1,0 +1,93 @@
+{
+  "name": "tmsis-bedrock-kb",
+  "version": "",
+  "description": "Jupyter notebooks that run SQL queries against the TMSIS Bedrock Knowledge Base.",
+  "longDescription": "Jupyter notebooks that run SQL queries against the TMSIS Bedrock Knowledge Base.",
+  "status": "Ideation",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "None",
+        "URL": "https://github.com/Enterprise-CMCS/tmsis-bedrock-kb/blob/main/README.md"
+      }
+    ],
+    "usageType": "governmentWideReuse",
+    "exemptionText": ""
+  },
+  "organization": "Centers for Medicare & Medicaid Services",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-bedrock-kb",
+  "repositoryHost": "github.com/CMS-Enterprise",
+  "repositoryVisibility": "private",
+  "homepageURL": "",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
+  "vcs": "git",
+  "laborHours": 9944,
+  "reuseFrequency": {
+    "forks": 0,
+    "clones": 0
+  },
+  "platforms": [
+    "mac",
+    "linux",
+    "other"
+  ],
+  "categories": [
+    "cloud-management"
+  ],
+  "softwareType": "standalone/other",
+  "languages": [
+    "Python",
+    "HCL",
+    "Jupyter Notebook",
+    "TypeScript",
+    "JavaScript",
+    "Makefile",
+    "Dockerfile",
+    "Shell"
+  ],
+  "maintenance": "contract",
+  "contractNumber": [
+    "47QTCA19D00KH: 75FCMC22F0123"
+  ],
+  "SBOM": "https://github.com/Enterprise-CMCS/tmsis-bedrock-kb/network/dependencies",
+  "relatedCode": [],
+  "reusedCode": [],
+  "partners": [],
+  "date": {
+    "created": "2025-06-16T20:07:15Z",
+    "lastModified": "2026-11-01T06:15:22Z",
+    "metadataLastUpdated": "2026-12-01T00:26:12.608Z"
+  },
+  "tags": [
+    "Python",
+    "Jupyter",
+    "SQL",
+    "TMSIS",
+    "CMS"
+  ],
+  "contact": {
+    "email": "cms_IT_service_desk@cms.hhs.gov",
+    "name": ""
+  },
+  "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-bedrock-kb/issues",
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "tools",
+  "userInput": false,
+  "fismaLevel": "Low",
+  "group": "CMS",
+  "projects": [
+    "TMSIS"
+  ],
+  "systems": [],
+  "subsetInHealthcare": [
+    "Operational",
+    "Medicaid"
+  ],
+  "userType": [
+    "Government"
+  ],
+  "maturityModelTier": 0
+}

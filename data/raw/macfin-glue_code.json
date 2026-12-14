@@ -1,0 +1,45 @@
+{
+  "name": "macfin-glue",
+  "description": "Glue source code files for MACFin.",
+  "status": "Production",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "MIT",
+        "URL": "https://github.com/Enterprise-CMCS/macfin-glue/blob/develop/LICENSE"
+      }
+    ],
+    "usageType": [
+      "governmentWideReuse"
+    ]
+  },
+  "organization": "CMS",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/macfin-glue/tree/develop",
+  "repositoryVisibility": "private",
+  "vcs": "git",
+  "laborHours": 1000,
+  "reuseFrequency": {
+    "forks": 0,
+    "clones": 25
+  },
+  "languages": [
+    "python"
+  ],
+  "maintenance": "contract",
+  "contractNumber": [
+    "GS-35F-303GA"
+  ],
+  "SBOM": "None",
+  "date": {
+    "created": "2026-08-31T00:00:00-04:00"
+  },
+  "tags": [
+    "macfin",
+    "glue"
+  ],
+  "contact": {
+    "email": "MACFinHelpDesk@cms.hhs.gov"
+  },
+  "feedbackMechanism": "Emails",
+  "AIUseCaseID": "0"
+}

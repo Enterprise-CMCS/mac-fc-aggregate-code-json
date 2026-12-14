@@ -1,0 +1,63 @@
+{
+  "name": "tmsis_regression_tests",
+  "description": "Regression Testing Framework for the T-MSIS Project",
+  "longDescription": "",
+  "status": "",
+  "permissions": {
+    "license": [
+      {
+        "name": "",
+        "URL": ""
+      }
+    ],
+    "usageType": "",
+    "exemptionText": ""
+  },
+  "organization": "",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis_regression_tests",
+  "projectURL": "",
+  "repositoryHost": "github",
+  "repositoryVisibility": "",
+  "vcs": "git",
+  "laborHours": 9853,
+  "reuseFrequency": {
+    "forks": 0,
+    "clones": 0
+  },
+  "platforms": [],
+  "categories": [],
+  "softwareType": "",
+  "languages": [
+    "Python",
+    "HTML",
+    "Groovy",
+    "Shell",
+    "Dockerfile"
+  ],
+  "maintenance": "",
+  "contractNumber": "",
+  "date": {
+    "created": "2018-04-04T23:32:47Z",
+    "lastModified": "2026-11-01T06:12:51Z",
+    "metaDataLastUpdated": "2026-12-01T00:17:39.940Z"
+  },
+  "tags": [],
+  "contact": {
+    "email": "",
+    "name": ""
+  },
+  "feedbackMechanisms": [
+    "https://github.com/Enterprise-CMCS/tmsis_regression_tests/issues"
+  ],
+  "localisation": false,
+  "repositoryType": "",
+  "userInput": false,
+  "fismaLevel": "",
+  "group": "",
+  "projects": [],
+  "systems": [],
+  "upstream": "",
+  "subsetInHealthcare": [],
+  "userType": [],
+  "maturityModelTier": 0
+}

@@ -1,0 +1,100 @@
+{
+  "name": "tmsis-nonprod-scratch",
+  "description": "Experimental code and handy common snippets for AREMAC, T-MSIS and related projects",
+  "longDescription": "Experimental code and handy common snippets",
+  "status": "Development",
+  "permissions": {
+    "licenses": [
+      {
+        "name": "None",
+        "URL": "https://github.com/Enterprise-CMCS/tmsis-nonprod-scratch/blob/main/README.md"
+      }
+    ],
+    "usageType": "governmentWideReuse",
+    "exemptionText": ""
+  },
+  "organization": "Centers for Medicare & Medicaid Services",
+  "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-nonprod-scratch",
+  "projectURL": "",
+  "repositoryHost": "github.com/CMS-Enterprise",
+  "repositoryVisibility": "private",
+  "vcs": "git",
+  "laborHours": 83703,
+  "reuseFrequency": {
+    "forks": 0
+  },
+  "platforms": [
+    "mac",
+    "linux",
+    "other"
+  ],
+  "categories": [
+    "cloud-management"
+  ],
+  "softwareType": "standalone/other",
+  "languages": [
+    "JavaScript",
+    "Jupyter Notebook",
+    "Python",
+    "CSS",
+    "VBA",
+    "HTML",
+    "HCL",
+    "Shell",
+    "Java",
+    "Mermaid",
+    "Dockerfile",
+    "Groovy",
+    "Scala",
+    "Rich Text Format",
+    "SCSS",
+    "Go",
+    "Ruby",
+    "Makefile",
+    "Go Template",
+    "TypeScript",
+    "Smarty"
+  ],
+  "maintenance": "contract",
+  "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+  "date": {
+    "created": "2018-07-20T02:52:16Z",
+    "lastModified": "2026-11-02T13:37:14Z",
+    "metaDataLastUpdated": "2026-12-01T00:10:05.703Z"
+  },
+  "tags": [
+    "JavaScript",
+    "Jupyter",
+    "Python",
+    "CSS",
+    "VBA",
+    "HTML",
+    "TMSIS",
+    "CMS"
+  ],
+  "contact": {
+    "email": "cms_IT_service_desk@cms.hhs.gov",
+    "name": ""
+  },
+  "feedbackMechanisms": [
+    "https://github.com/Enterprise-CMCS/tmsis-nonprod-scratch/issues"
+  ],
+  "localisation": false,
+  "repositoryType": "tools",
+  "userInput": false,
+  "fismaLevel": "Low",
+  "group": "CMS",
+  "projects": [
+    "TMSIS"
+  ],
+  "systems": [],
+  "upstream": "",
+  "subsetInHealthcare": [
+    "Operational",
+    "Medicaid"
+  ],
+  "userType": [
+    "Government"
+  ],
+  "maturityModelTier": 2
+}

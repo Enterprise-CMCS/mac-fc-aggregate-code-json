@@ -15,31 +15,30 @@
       },
       "contractNumber": "75FCMC19D0091:75FCMC21F0001",
       "date": {
-        "created": "2026-05-06T18:40:50Z",
-        "lastModified": "2026-11-11T17:12:28Z",
-        "metaDataLastUpdated": "2026-12-01T00:27:00.188Z"
+        "created": "2023-03-09T19:42:04Z",
+        "lastModified": "2025-07-07T17:49:17Z",
+        "metaDataLastUpdated": "2025-07-07T17:51:07.465Z"
       },
-      "description": "",
+      "description": "Explore Medicaid and CHIP Core Set quality measures reported by states and territories.",
       "feedbackMechanisms": [
-        "https://github.com/Enterprise-CMCS/MACScorecard-Frontend/issues"
+        "https://github.com/Enterprise-CMCS/MAC-CoreSet-DataDashboard-Frontend/issues"
       ],
       "fismaLevel": "Moderate",
       "group": "CMCS/DSG",
-      "laborHours": 18014,
+      "laborHours": 22814,
       "languages": [
         "TypeScript",
         "HTML",
         "SCSS",
-        "Shell",
         "JavaScript",
-        "CSS",
+        "Shell",
         "Python"
       ],
       "localisation": false,
-      "longDescription": "The Centers for Medicare \u0026 Medicaid Services (CMS) developed the Medicaid and Children’s Health Insurance Program (CHIP) Scorecard to improve public transparency about the administration and outcomes of these programs. States and CMS can use the Medicaid and CHIP (MAC) Scorecard to drive improvements in areas such as state and federal alignment, beneficiary health outcomes, and program administration.",
+      "longDescription": "The Centers for Medicare \u0026 Medicaid Services (CMS) Core Set Data Dashboard presents quality measures for Medicaid and the Children’s Health Insurance Program (CHIP). The dashboard lets users explore and compare state and territory results through interactive charts, maps, and tables.",
       "maintenance": "contract",
       "maturityModelTier": 0,
-      "name": "MAC-CoreSet-DataDashboard-Frontend",
+      "name": "Core Set Data Dashboard",
       "organization": "Centers for Medicare \u0026 Medicaid Services",
       "permissions": {
         "exemptionText": "",
@@ -54,9 +53,9 @@
       "platforms": [
         "web"
       ],
-      "projectURL": "https://www.medicaid.gov/state-overviews/scorecard/main",
+      "projectURL": "https://www.medicaid.gov/medicaid/quality-of-care/core-set-data-dashboard/",
       "projects": [],
-      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryHost": "github.com/Enterprise-CMCS",
       "repositoryType": "website",
       "repositoryURL": "https://github.com/Enterprise-CMCS/MAC-CoreSet-DataDashboard-Frontend",
       "repositoryVisibility": "private",
@@ -1234,8 +1233,8 @@
       ],
       "date": {
         "created": "2025-10-06T16:54:35Z",
-        "lastModified": "2026-10-30T14:03:45Z",
-        "metadataLastUpdated": "2026-11-01T00:10:26.284Z"
+        "lastModified": "2026-11-03T15:35:37Z",
+        "metadataLastUpdated": "2026-12-01T00:11:52.189Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -1316,8 +1315,8 @@
       ],
       "date": {
         "created": "2025-02-20T19:34:25Z",
-        "lastModified": "2026-10-30T14:03:51Z",
-        "metadataLastUpdated": "2026-11-01T00:16:19.087Z"
+        "lastModified": "2026-11-03T15:35:46Z",
+        "metadataLastUpdated": "2026-12-01T00:18:51.382Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -1327,7 +1326,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS/DSG",
       "homepageURL": "",
-      "laborHours": 8329,
+      "laborHours": 8367,
       "languages": [
         "Python",
         "Jupyter Notebook"
@@ -1385,7 +1384,7 @@
         "Government"
       ],
       "vcs": "git",
-      "version": ""
+      "version": "bh-2023"
     },
     {
       "AIUseCaseID": "0",
@@ -1400,8 +1399,8 @@
       ],
       "date": {
         "created": "2026-04-16T12:33:09Z",
-        "lastModified": "2026-10-30T14:03:57Z",
-        "metadataLastUpdated": "2026-11-01T00:21:09.523Z"
+        "lastModified": "2026-11-06T14:12:30Z",
+        "metadataLastUpdated": "2026-12-01T00:25:16.567Z"
       },
       "description": "Code for the construction of the community engagement data mart used for community engagement reporting in CMCS.",
       "disclaimerText": "",
@@ -1411,7 +1410,7 @@
       "fismaLevel": "",
       "group": "",
       "homepageURL": "",
-      "laborHours": 9245,
+      "laborHours": 9286,
       "languages": [
         "Jupyter Notebook",
         "Python"
@@ -1474,8 +1473,8 @@
       ],
       "date": {
         "created": "2025-03-25T18:22:00Z",
-        "lastModified": "2026-10-30T14:04:02Z",
-        "metadataLastUpdated": "2026-11-01T00:22:36.314Z"
+        "lastModified": "2026-11-03T15:35:55Z",
+        "metadataLastUpdated": "2026-12-01T00:26:49.202Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -1485,7 +1484,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 3638,
+      "laborHours": 3735,
       "languages": [
         "C#"
       ],
@@ -1569,8 +1568,8 @@
       ],
       "date": {
         "created": "2025-10-14T12:46:42Z",
-        "lastModified": "2026-10-30T14:04:09Z",
-        "metadataLastUpdated": "2026-11-01T00:04:10.660Z"
+        "lastModified": "2026-11-03T15:36:04Z",
+        "metadataLastUpdated": "2026-12-01T00:04:58.757Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -1656,8 +1655,8 @@
       ],
       "date": {
         "created": "2024-10-15T20:11:50Z",
-        "lastModified": "2026-10-30T14:04:14Z",
-        "metadataLastUpdated": "2026-11-01T00:08:22.254Z"
+        "lastModified": "2026-11-03T15:36:14Z",
+        "metadataLastUpdated": "2026-12-01T00:08:48.225Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -1816,8 +1815,8 @@
       ],
       "date": {
         "created": "2023-05-31T20:27:55Z",
-        "lastModified": "2026-10-30T14:04:20Z",
-        "metadataLastUpdated": "2026-11-01T00:39:53.781Z"
+        "lastModified": "2026-11-03T15:36:21Z",
+        "metadataLastUpdated": "2026-12-01T00:48:38.086Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -1827,7 +1826,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS/DSG",
       "homepageURL": "",
-      "laborHours": 13146,
+      "laborHours": 14365,
       "languages": [
         "Jupyter Notebook",
         "Python",
@@ -1902,7 +1901,7 @@
       "date": {
         "created": "2023-07-10T20:21:51Z",
         "lastModified": "2026-11-03T15:36:31Z",
-        "metadataLastUpdated": "2026-11-19T17:50:52.891Z"
+        "metadataLastUpdated": "2026-12-01T00:28:41.534Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -1985,8 +1984,8 @@
       ],
       "date": {
         "created": "2025-12-22T17:40:36Z",
-        "lastModified": "2026-10-30T14:04:31Z",
-        "metadataLastUpdated": "2026-11-01T00:02:45.634Z"
+        "lastModified": "2026-11-03T15:36:40Z",
+        "metadataLastUpdated": "2026-12-01T00:04:00.989Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -2064,8 +2063,8 @@
       "contractNumber": [],
       "date": {
         "created": "2026-10-06T15:42:39Z",
-        "lastModified": "2026-10-30T14:04:36Z",
-        "metadataLastUpdated": "2026-11-01T00:40:51.596Z"
+        "lastModified": "2026-11-02T20:30:47Z",
+        "metadataLastUpdated": "2026-12-01T00:48:44.097Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -2131,8 +2130,8 @@
       ],
       "date": {
         "created": "2023-06-29T16:45:01Z",
-        "lastModified": "2026-10-30T14:04:41Z",
-        "metadataLastUpdated": "2026-11-01T00:24:56.702Z"
+        "lastModified": "2026-11-03T15:36:49Z",
+        "metadataLastUpdated": "2026-12-01T00:29:55.115Z"
       },
       "description": "This repository will contain an archive of code and methodology documentation used to respond to DataConnect support desk analytic requests. The purpose of this repository is to promote open sharing of prior request methods to enhance productivity on answering future requests.",
       "disclaimerText": "",
@@ -2213,8 +2212,8 @@
       "contractNumber": [],
       "date": {
         "created": "2026-09-02T16:38:41Z",
-        "lastModified": "2026-10-30T14:04:46Z",
-        "metadataLastUpdated": "2026-11-01T00:16:22.183Z"
+        "lastModified": "2026-11-04T17:59:18Z",
+        "metadataLastUpdated": "2026-12-01T00:18:13.760Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -2224,7 +2223,7 @@
       "fismaLevel": "",
       "group": "",
       "homepageURL": "",
-      "laborHours": 4263,
+      "laborHours": 4366,
       "languages": [
         "Python"
       ],
@@ -2282,8 +2281,8 @@
       ],
       "date": {
         "created": "2024-02-20T16:41:18Z",
-        "lastModified": "2026-10-30T14:04:51Z",
-        "metadataLastUpdated": "2026-11-01T00:09:15.038Z"
+        "lastModified": "2026-11-03T15:36:57Z",
+        "metadataLastUpdated": "2026-12-01T00:09:49.423Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -2436,8 +2435,8 @@
       ],
       "date": {
         "created": "2023-06-12T02:09:49Z",
-        "lastModified": "2026-10-30T14:04:55Z",
-        "metadataLastUpdated": "2026-11-01T00:37:23.387Z"
+        "lastModified": "2026-11-03T15:37:07Z",
+        "metadataLastUpdated": "2026-12-01T00:44:33.143Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -2447,7 +2446,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS/DSG",
       "homepageURL": "",
-      "laborHours": 5850,
+      "laborHours": 7575,
       "languages": [
         "Python",
         "Jupyter Notebook"
@@ -2519,8 +2518,8 @@
       ],
       "date": {
         "created": "2023-10-04T15:49:51Z",
-        "lastModified": "2026-10-30T20:26:58Z",
-        "metadataLastUpdated": "2026-11-01T00:22:16.645Z"
+        "lastModified": "2026-11-03T16:41:31Z",
+        "metadataLastUpdated": "2026-12-01T00:27:34.729Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -2530,7 +2529,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS/DSG",
       "homepageURL": "",
-      "laborHours": 7532,
+      "laborHours": 7533,
       "languages": [
         "Python",
         "Jupyter Notebook",
@@ -2604,8 +2603,8 @@
       ],
       "date": {
         "created": "2023-10-04T15:41:51Z",
-        "lastModified": "2026-10-30T14:05:06Z",
-        "metadataLastUpdated": "2026-11-01T00:30:47.272Z"
+        "lastModified": "2026-11-03T15:37:16Z",
+        "metadataLastUpdated": "2026-12-01T00:36:28.286Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -2757,6 +2756,7 @@
     {
       "AIUseCaseID": "0",
       "SBOM": "https://github.com/Enterprise-CMCS/da-sponsor-repayment/network/dependencies",
+      "categories": [],
       "contact": {
         "email": "nicole.morelock@cms.hhs.gov",
         "name": "Nicole Morelock"
@@ -2765,17 +2765,30 @@
         "47QTCA23D007S: 75FCMC25FJ132"
       ],
       "date": {
-        "created": "2026-08-26T00:00:00-04:00"
+        "created": "2026-08-05T19:59:16Z",
+        "lastModified": "2026-11-10T21:57:40Z",
+        "metadataLastUpdated": "2026-12-11T19:41:41.362Z"
       },
       "description": "This repository houses the code which is used to analyze the population for Sponsor Repayment project. The primary goal is to find the claims for the population.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
       "feedbackMechanism": "https://github.com/Enterprise-CMCS/da-sponsor-repayment/issues",
-      "laborHours": 10,
+      "fismaLevel": "",
+      "group": "",
+      "homepageURL": "",
+      "laborHours": 8376,
       "languages": [
+        "Jupyter Notebook",
         "Python"
       ],
+      "localisation": false,
+      "longDescription": "",
       "maintenance": "contract",
+      "maturityModelTier": 0,
       "name": "da-sponsor-repayment",
       "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
       "permissions": {
         "licenses": [
           {
@@ -2787,13 +2800,22 @@
           "governmentWideReuse"
         ]
       },
+      "platforms": [],
+      "projects": [],
+      "relatedCode": [],
+      "repositoryHost": "github",
+      "repositoryType": "",
       "repositoryURL": "https://github.com/Enterprise-CMCS/da-sponsor-repayment",
       "repositoryVisibility": "private",
       "reuseFrequency": {
         "clones": 0,
         "forks": 0
       },
+      "reusedCode": [],
+      "softwareType": "",
       "status": "Production",
+      "subsetInHealthcare": [],
+      "systems": [],
       "tags": [
         "da-sponsor-repayment",
         "FFS claims",
@@ -2803,7 +2825,10 @@
         "repayment",
         "immigration"
       ],
-      "vcs": "git"
+      "userInput": false,
+      "userType": [],
+      "vcs": "git",
+      "version": ""
     },
     {
       "AIUseCaseID": "0",
@@ -2820,8 +2845,8 @@
       ],
       "date": {
         "created": "2025-03-26T19:37:10Z",
-        "lastModified": "2026-10-30T14:05:10Z",
-        "metadataLastUpdated": "2026-11-01T00:02:40.375Z"
+        "lastModified": "2026-11-04T18:02:04Z",
+        "metadataLastUpdated": "2026-12-01T00:03:36.308Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -2888,6 +2913,8 @@
       "version": ""
     },
     {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/da-taf-ivv/network/dependencies",
       "categories": [
         "data-analytics"
       ],
@@ -2895,18 +2922,23 @@
         "email": "rbhasker@index-analytics.com",
         "name": "Ganapathi Raman Bhasker"
       },
-      "contractNumber": "75FCMC19D0091/75FCMC21F0001",
+      "contractNumber": [
+        "75FCMC19D0091/75FCMC21F0001"
+      ],
       "date": {
         "created": "2024-03-21T12:46:12Z",
-        "lastModified": "2026-10-30T14:05:15Z",
-        "metaDataLastUpdated": "2026-11-01T00:03:36.470Z"
+        "lastModified": "2026-11-03T15:37:35Z",
+        "metaDataLastUpdated": "2026-11-01T00:03:36.470Z",
+        "metadataLastUpdated": "2026-12-01T00:04:07.864Z"
       },
       "description": "",
-      "feedbackMechanisms": [
-        "https://github.com/Enterprise-CMCS/da-taf-ivv/issues"
-      ],
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/da-taf-ivv/issues",
       "fismaLevel": "Moderate",
       "group": "CMCS/DSG",
+      "homepageURL": "",
       "laborHours": 10450,
       "languages": [
         "Python",
@@ -2918,6 +2950,7 @@
       "maturityModelTier": 0,
       "name": "da-taf-ivv",
       "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
       "permissions": {
         "exemptionText": "",
         "licenses": [
@@ -2931,17 +2964,19 @@
       "platforms": [
         "other"
       ],
-      "projectURL": "",
       "projects": [
         "None"
       ],
+      "relatedCode": [],
       "repositoryHost": "github.com/Enterprise-CMCS",
       "repositoryType": "data",
       "repositoryURL": "https://github.com/Enterprise-CMCS/da-taf-ivv",
       "repositoryVisibility": "private",
       "reuseFrequency": {
+        "clones": 0,
         "forks": 0
       },
+      "reusedCode": [],
       "softwareType": "standalone/other",
       "status": "Development",
       "subsetInHealthcare": [
@@ -2955,12 +2990,12 @@
         "Medicaid Data",
         "TAF QC"
       ],
-      "upstream": "",
       "userInput": false,
       "userType": [
         "Government"
       ],
-      "vcs": "git"
+      "vcs": "git",
+      "version": ""
     },
     {
       "AIUseCaseID": "0",
@@ -3117,8 +3152,8 @@
       ],
       "date": {
         "created": "2024-10-10T12:14:30Z",
-        "lastModified": "2026-10-30T14:05:24Z",
-        "metadataLastUpdated": "2026-11-01T00:10:14.771Z"
+        "lastModified": "2026-11-03T15:37:53Z",
+        "metadataLastUpdated": "2026-12-01T00:11:28.764Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -3681,7 +3716,7 @@
         "mac-fc-dso-metrics",
         "mac-fc-report-dso-event"
       ],
-      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryHost": "github.com/Enterprise-CMCS",
       "repositoryType": "tools",
       "repositoryURL": "https://github.com/Enterprise-CMCS/mac-fc-dso-metrics-configs",
       "repositoryVisibility": "private",
@@ -3757,7 +3792,7 @@
       "projects": [
         "MACBIS Embedded"
       ],
-      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryHost": "github.com/Enterprise-CMCS",
       "repositoryType": "tools",
       "repositoryURL": "https://github.com/Enterprise-CMCS/mac-fc-embedded",
       "repositoryVisibility": "private",
@@ -3918,7 +3953,7 @@
       "projects": [
         "ProfessorMAC"
       ],
-      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryHost": "github.com/Enterprise-CMCS",
       "repositoryType": "website",
       "repositoryURL": "https://github.com/Enterprise-CMCS/mac-fc-professor-mac",
       "repositoryVisibility": "internal",
@@ -3957,17 +3992,17 @@
       },
       "contractNumber": "47QTCA21D00AC",
       "date": {
-        "created": "2023-03-23T16:40:53Z",
-        "lastModified": "2025-05-29T18:09:46Z",
-        "metaDataLastUpdated": "2025-06-01T00:18:04.619Z"
+        "created": "2024-04-02T16:20:48Z",
+        "lastModified": "2025-08-14T17:01:37Z",
+        "metaDataLastUpdated": "2026-12-01T00:48:22.255Z"
       },
-      "description": "Racer is a tool designed to manage temporary access to private codebases for companies bidding on a contract.",
+      "description": "",
       "feedbackMechanisms": [
         "https://github.com/Enterprise-CMCS/mac-fc-racer/issues"
       ],
       "fismaLevel": "Moderate",
       "group": "CMCS/DSG",
-      "laborHours": 11521,
+      "laborHours": 1869,
       "languages": [
         "Python",
         "Shell"
@@ -3995,7 +4030,7 @@
       "projects": [
         "MACBIS racer"
       ],
-      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryHost": "github.com/Enterprise-CMCS",
       "repositoryType": "tools",
       "repositoryURL": "https://github.com/Enterprise-CMCS/mac-fc-racer",
       "repositoryVisibility": "private",
@@ -4075,7 +4110,7 @@
         "Developer-Portal",
         "DSO-Metrics"
       ],
-      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryHost": "github.com/Enterprise-CMCS",
       "repositoryType": "libraries",
       "repositoryURL": "https://github.com/Enterprise-CMCS/mac-fc-shared",
       "repositoryVisibility": "internal",
@@ -4098,85 +4133,6 @@
         "Government"
       ],
       "vcs": "git"
-    },
-    {
-      "AIUseCaseID": "0",
-      "SBOM": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/network/dependencies",
-      "categories": [
-        "security-compliance",
-        "data-analytics"
-      ],
-      "contact": {
-        "email": "dataconnect@cmsdataconnect.us",
-        "name": "Zach Holden"
-      },
-      "contractNumber": [
-        "75FCMC21F0108"
-      ],
-      "date": {
-        "created": "2026-08-18T13:00:42Z",
-        "lastModified": "2026-09-30T13:05:10Z",
-        "metadataLastUpdated": "2026-10-01T00:35:00.360Z"
-      },
-      "description": "This repository contains AI enablement tooling, configurations, and resources for the MAC-DC DataConnect platform.",
-      "disclaimerText": "",
-      "disclaimerURL": "",
-      "downloadURL": "",
-      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/issues",
-      "group": "",
-      "homepageURL": "",
-      "laborHours": 9515,
-      "languages": [
-        "Python",
-        "Shell",
-        "Makefile"
-      ],
-      "localisation": false,
-      "longDescription": "",
-      "maintenance": "contract",
-      "maturityModelTier": 1,
-      "name": "macdc-ai-enablement",
-      "organization": "Centers for Medicare \u0026 Medicaid Services",
-      "partners": [],
-      "permissions": {
-        "exemptionText": "",
-        "licenses": [
-          {
-            "URL": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/blob/main/LICENSE",
-            "name": "CC0-1.0"
-          }
-        ],
-        "usageType": "governmentWideReuse"
-      },
-      "platforms": [
-        "other"
-      ],
-      "projects": [
-        "DataConnect"
-      ],
-      "relatedCode": [],
-      "repositoryURL": "https://github.com/Enterprise-CMCS/macdc-ai-enablement",
-      "repositoryVisibility": "private",
-      "reuseFrequency": {
-        "clones": 0,
-        "forks": 0
-      },
-      "reusedCode": [],
-      "subsetInHealthcare": [
-        "Medicaid"
-      ],
-      "systems": [],
-      "tags": [
-        "AWS",
-        "DataConnect",
-        "MAC_DC"
-      ],
-      "userInput": false,
-      "userType": [
-        "Government"
-      ],
-      "vcs": "git",
-      "version": "0.0.0"
     },
     {
       "AIUseCaseID": "0",
@@ -4246,6 +4202,85 @@
       "reusedCode": [],
       "softwareType": "",
       "status": "",
+      "subsetInHealthcare": [
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "AWS",
+        "DataConnect",
+        "MAC_DC"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": "0.0.0"
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/network/dependencies",
+      "categories": [
+        "security-compliance",
+        "data-analytics"
+      ],
+      "contact": {
+        "email": "dataconnect@cmsdataconnect.us",
+        "name": "Zach Holden"
+      },
+      "contractNumber": [
+        "75FCMC21F0108"
+      ],
+      "date": {
+        "created": "2026-08-18T13:00:42Z",
+        "lastModified": "2026-09-30T13:05:10Z",
+        "metadataLastUpdated": "2026-10-01T00:35:00.360Z"
+      },
+      "description": "This repository contains AI enablement tooling, configurations, and resources for the MAC-DC DataConnect platform.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/issues",
+      "group": "",
+      "homepageURL": "",
+      "laborHours": 9515,
+      "languages": [
+        "Python",
+        "Shell",
+        "Makefile"
+      ],
+      "localisation": false,
+      "longDescription": "",
+      "maintenance": "contract",
+      "maturityModelTier": 1,
+      "name": "macdc-ai-enablement",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/blob/main/LICENSE",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "other"
+      ],
+      "projects": [
+        "DataConnect"
+      ],
+      "relatedCode": [],
+      "repositoryURL": "https://github.com/Enterprise-CMCS/macdc-ai-enablement",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
       "subsetInHealthcare": [
         "Medicaid"
       ],
@@ -4708,8 +4743,8 @@
       ],
       "date": {
         "created": "2025-11-06T15:57:58Z",
-        "lastModified": "2026-11-03T15:07:17Z",
-        "metadataLastUpdated": "2026-12-01T00:09:30.142Z"
+        "lastModified": "2026-09-30T16:07:04Z",
+        "metadataLastUpdated": "2026-10-01T00:10:40.408Z"
       },
       "description": "This repository provides the version-controlled foundation for DataConnect’s metadata governance, including IaC templates, data contracts, vocabularies, and documentation that make metadata the control plane for ingestion, transformation, access, and compliance.",
       "disclaimerText": "",
@@ -4719,7 +4754,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 6511,
+      "laborHours": 5972,
       "languages": [
         "Python"
       ],
@@ -4796,8 +4831,8 @@
       ],
       "date": {
         "created": "2025-11-06T15:57:58Z",
-        "lastModified": "2026-09-30T16:07:04Z",
-        "metadataLastUpdated": "2026-10-01T00:10:40.408Z"
+        "lastModified": "2026-11-03T15:07:17Z",
+        "metadataLastUpdated": "2026-12-01T00:09:30.142Z"
       },
       "description": "This repository provides the version-controlled foundation for DataConnect’s metadata governance, including IaC templates, data contracts, vocabularies, and documentation that make metadata the control plane for ingestion, transformation, access, and compliance.",
       "disclaimerText": "",
@@ -4807,7 +4842,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 5972,
+      "laborHours": 6511,
       "languages": [
         "Python"
       ],
@@ -4967,92 +5002,6 @@
       ],
       "date": {
         "created": "2023-01-26T18:37:29Z",
-        "lastModified": "2026-09-30T16:13:52Z",
-        "metadataLastUpdated": "2026-10-01T00:50:39.406Z"
-      },
-      "description": "This repository maintains the source code for DataConnect's extract-transform-load operations, including data transformation modules, pipeline definitions, and associated orchestration processes.",
-      "disclaimerText": "",
-      "disclaimerURL": "",
-      "downloadURL": "",
-      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macdc-etl/issues",
-      "fismaLevel": "Moderate",
-      "group": "CMCS",
-      "homepageURL": "",
-      "laborHours": 20292,
-      "languages": [
-        "Python",
-        "HiveQL",
-        "Makefile",
-        "Shell"
-      ],
-      "localisation": false,
-      "longDescription": "This repository is where DataConnect is putting all of its ETL code and processes.",
-      "maintenance": "contract",
-      "maturityModelTier": 2,
-      "name": "macdc-etl",
-      "organization": "Centers for Medicare \u0026 Medicaid Services",
-      "partners": [],
-      "permissions": {
-        "exemptionText": "",
-        "licenses": [
-          {
-            "URL": "https://github.com/Enterprise-CMCS/macdc-etl/blob/main/LICENSE",
-            "name": "CC0-1.0"
-          }
-        ],
-        "usageType": "governmentWideReuse"
-      },
-      "platforms": [
-        "other"
-      ],
-      "projects": [
-        "DataConnect"
-      ],
-      "relatedCode": [],
-      "repositoryHost": "github.com/Enterprise-CMCS",
-      "repositoryType": "application",
-      "repositoryURL": "https://github.com/Enterprise-CMCS/macdc-etl",
-      "repositoryVisibility": "private",
-      "reuseFrequency": {
-        "clones": 0,
-        "forks": 0
-      },
-      "reusedCode": [],
-      "softwareType": "standalone/backend",
-      "status": "Production",
-      "subsetInHealthcare": [
-        "Medicaid"
-      ],
-      "systems": [],
-      "tags": [
-        "AWS",
-        "Lambda",
-        "DataConnect",
-        "MAC_DC"
-      ],
-      "userInput": false,
-      "userType": [
-        "Government"
-      ],
-      "vcs": "git",
-      "version": ""
-    },
-    {
-      "AIUseCaseID": "0",
-      "SBOM": "https://github.com/Enterprise-CMCS/macdc-etl/network/dependencies",
-      "categories": [
-        "cloud-management",
-        "data-analytics"
-      ],
-      "contact": {
-        "email": "dataconnect@cmsdataconnect.us",
-        "name": "Zach Holden"
-      },
-      "contractNumber": [
-        "75FCMC21F0108"
-      ],
-      "date": {
-        "created": "2023-01-26T18:37:29Z",
         "lastModified": "2026-11-10T15:34:44Z",
         "metadataLastUpdated": "2026-12-01T00:37:04.934Z"
       },
@@ -5125,6 +5074,92 @@
     },
     {
       "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/macdc-etl/network/dependencies",
+      "categories": [
+        "cloud-management",
+        "data-analytics"
+      ],
+      "contact": {
+        "email": "dataconnect@cmsdataconnect.us",
+        "name": "Zach Holden"
+      },
+      "contractNumber": [
+        "75FCMC21F0108"
+      ],
+      "date": {
+        "created": "2023-01-26T18:37:29Z",
+        "lastModified": "2026-09-30T16:13:52Z",
+        "metadataLastUpdated": "2026-10-01T00:50:39.406Z"
+      },
+      "description": "This repository maintains the source code for DataConnect's extract-transform-load operations, including data transformation modules, pipeline definitions, and associated orchestration processes.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macdc-etl/issues",
+      "fismaLevel": "Moderate",
+      "group": "CMCS",
+      "homepageURL": "",
+      "laborHours": 20292,
+      "languages": [
+        "Python",
+        "HiveQL",
+        "Makefile",
+        "Shell"
+      ],
+      "localisation": false,
+      "longDescription": "This repository is where DataConnect is putting all of its ETL code and processes.",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "macdc-etl",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/macdc-etl/blob/main/LICENSE",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "other"
+      ],
+      "projects": [
+        "DataConnect"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/macdc-etl",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/backend",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "AWS",
+        "Lambda",
+        "DataConnect",
+        "MAC_DC"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
       "SBOM": "https://github.com/Enterprise-CMCS/macdc-lambdas/network/dependencies",
       "categories": [
         "cloud-management",
@@ -5139,8 +5174,8 @@
       ],
       "date": {
         "created": "2023-02-15T21:50:19Z",
-        "lastModified": "2026-11-09T19:44:28Z",
-        "metadataLastUpdated": "2026-12-01T00:46:34.195Z"
+        "lastModified": "2026-09-28T13:23:49Z",
+        "metadataLastUpdated": "2026-10-01T01:03:05.089Z"
       },
       "description": "This repository maintains AWS Lambda function implementations for the DataConnect architecture, serving as both source control and deployment staging area for Lambda deployment packages.",
       "disclaimerText": "",
@@ -5150,7 +5185,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 7805,
+      "laborHours": 7681,
       "languages": [
         "Python",
         "Makefile",
@@ -5225,8 +5260,8 @@
       ],
       "date": {
         "created": "2023-02-15T21:50:19Z",
-        "lastModified": "2026-09-28T13:23:49Z",
-        "metadataLastUpdated": "2026-10-01T01:03:05.089Z"
+        "lastModified": "2026-11-09T19:44:28Z",
+        "metadataLastUpdated": "2026-12-01T00:46:34.195Z"
       },
       "description": "This repository maintains AWS Lambda function implementations for the DataConnect architecture, serving as both source control and deployment staging area for Lambda deployment packages.",
       "disclaimerText": "",
@@ -5236,7 +5271,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 7681,
+      "laborHours": 7805,
       "languages": [
         "Python",
         "Makefile",
@@ -5387,16 +5422,16 @@
         "data-analytics"
       ],
       "contact": {
-        "email": "dataconnect@cmsdataconnect.us",
-        "name": "Zach Holden"
+        "email": "user-093@example.com",
+        "name": "user-467"
       },
       "contractNumber": [
         "75FCMC21F0108"
       ],
       "date": {
         "created": "2022-07-19T20:33:51Z",
-        "lastModified": "2026-11-12T16:03:15Z",
-        "metadataLastUpdated": "2026-12-01T00:22:11.993Z"
+        "lastModified": "2026-09-30T16:07:00Z",
+        "metadataLastUpdated": "2026-10-01T00:30:35.305Z"
       },
       "description": "This repository functions as the centralized infrastructure-as-code repository containing all Terraform modules, configurations, and deployment specifications for the DataConnect project infrastructure stack.",
       "disclaimerText": "",
@@ -5406,7 +5441,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 17356,
+      "laborHours": 16990,
       "languages": [
         "HCL",
         "Python",
@@ -5473,16 +5508,16 @@
         "data-analytics"
       ],
       "contact": {
-        "email": "user-093@example.com",
-        "name": "user-467"
+        "email": "dataconnect@cmsdataconnect.us",
+        "name": "Zach Holden"
       },
       "contractNumber": [
         "75FCMC21F0108"
       ],
       "date": {
         "created": "2022-07-19T20:33:51Z",
-        "lastModified": "2026-09-30T16:07:00Z",
-        "metadataLastUpdated": "2026-10-01T00:30:35.305Z"
+        "lastModified": "2026-11-12T16:03:15Z",
+        "metadataLastUpdated": "2026-12-01T00:22:11.993Z"
       },
       "description": "This repository functions as the centralized infrastructure-as-code repository containing all Terraform modules, configurations, and deployment specifications for the DataConnect project infrastructure stack.",
       "disclaimerText": "",
@@ -5492,7 +5527,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 16990,
+      "laborHours": 17356,
       "languages": [
         "HCL",
         "Python",
@@ -7411,6 +7446,51 @@
       ],
       "vcs": "git",
       "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "None",
+      "contact": {
+        "email": "MACFinHelpDesk@cms.hhs.gov"
+      },
+      "contractNumber": [
+        "GS-35F-303GA"
+      ],
+      "date": {
+        "created": "2026-08-31T00:00:00-04:00"
+      },
+      "description": "Glue source code files for MACFin.",
+      "feedbackMechanism": "Emails",
+      "laborHours": 1000,
+      "languages": [
+        "python"
+      ],
+      "maintenance": "contract",
+      "name": "macfin-glue",
+      "organization": "CMS",
+      "permissions": {
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/macfin-glue/blob/develop/LICENSE",
+            "name": "MIT"
+          }
+        ],
+        "usageType": [
+          "governmentWideReuse"
+        ]
+      },
+      "repositoryURL": "https://github.com/Enterprise-CMCS/macfin-glue/tree/develop",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 25,
+        "forks": 0
+      },
+      "status": "Production",
+      "tags": [
+        "macfin",
+        "glue"
+      ],
+      "vcs": "git"
     },
     {
       "AIUseCaseID": "0",
@@ -12037,8 +12117,8 @@
       ],
       "date": {
         "created": "2024-10-15T20:16:11Z",
-        "lastModified": "2026-10-30T14:05:33Z",
-        "metadataLastUpdated": "2026-11-01T00:29:07.351Z"
+        "lastModified": "2026-11-03T15:38:22Z",
+        "metadataLastUpdated": "2026-12-01T00:35:33.026Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -12123,8 +12203,8 @@
       ],
       "date": {
         "created": "2025-01-30T13:10:09Z",
-        "lastModified": "2026-10-30T14:05:37Z",
-        "metadataLastUpdated": "2026-11-01T00:13:59.568Z"
+        "lastModified": "2026-11-03T19:34:19Z",
+        "metadataLastUpdated": "2026-12-01T00:15:40.264Z"
       },
       "description": "",
       "disclaimerText": "",
@@ -12134,7 +12214,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS/DSG",
       "homepageURL": "",
-      "laborHours": 6653,
+      "laborHours": 6952,
       "languages": [
         "Python"
       ],
@@ -12280,8 +12360,8 @@
       ],
       "date": {
         "created": "2016-02-13T07:02:20Z",
-        "lastModified": "2026-10-30T14:28:53Z",
-        "metadataLastUpdated": "2026-11-01T00:12:31.846Z"
+        "lastModified": "2026-11-11T15:43:05Z",
+        "metadataLastUpdated": "2026-12-01T00:12:19.362Z"
       },
       "description": "File processing pipeline, web dashboard and core libraries for the Transformed-Medicaid Statistical Information System (T-MSIS)",
       "disclaimerText": "",
@@ -12291,7 +12371,103 @@
       "fismaLevel": "High",
       "group": "CMS",
       "homepageURL": "",
-      "laborHours": 91626,
+      "laborHours": 91645,
+      "languages": [
+        "HTML",
+        "Java",
+        "Python",
+        "JavaScript",
+        "HCL",
+        "Thrift",
+        "Shell",
+        "Scala",
+        "Groovy",
+        "Dockerfile",
+        "CSS",
+        "Rich Text Format",
+        "Ruby",
+        "SCSS",
+        "Makefile"
+      ],
+      "localisation": false,
+      "longDescription": "The [Transformed Medicaid Statistical Information} System](https://www.medicaid.gov/medicaid/data-and-systems/macbis/tmsis/index.html) (T-MSIS) receives claims and eligibility data from states via EFT, acknowledges the receipt and reports any errors via Receipt and Control, then kicks off a processing pipeline in Elastic Map Reduce (EMR) if all R+C checks are successful.",
+      "maintenance": "contract",
+      "maturityModelTier": 4,
+      "name": "tmsis",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis/blob/develop/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projects": [
+        "TMSIS"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "library",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "tmsis"
+      ],
+      "userInput": true,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": "2.8.4.2.2"
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis/network/dependencies",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2016-02-13T07:02:20Z",
+        "lastModified": "2026-11-11T15:43:05Z",
+        "metadataLastUpdated": "2026-12-01T00:12:19.362Z"
+      },
+      "description": "File processing pipeline, web dashboard and core libraries for the Transformed-Medicaid Statistical Information System (T-MSIS)",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis/issues",
+      "fismaLevel": "High",
+      "group": "CMS",
+      "homepageURL": "",
+      "laborHours": 91645,
       "languages": [
         "HTML",
         "Java",
@@ -12373,8 +12549,85 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2024-03-18T16:07:55Z",
-        "lastModified": "2026-10-01T10:19:44Z",
-        "metaDataLastUpdated": "2026-11-01T00:07:19.389Z"
+        "lastModified": "2026-11-02T13:38:09Z",
+        "metaDataLastUpdated": "2026-12-01T00:08:04.606Z"
+      },
+      "description": "Deprecated container scanner.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-action-containerscanner/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 8749,
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "localisation": false,
+      "longDescription": "Deprecated container scanner. Look for tmsis-container-vulnerability-scanner",
+      "maintenance": "contract",
+      "maturityModelTier": 0,
+      "name": "tmsis-action-containerscanner",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-action-containerscanner/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "openSource"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "libraries",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-action-containerscanner",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "tools",
+      "status": "Archival",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "JavaScript",
+        "Github Actions",
+        "TypeScript"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "app_id": "tmsis-action-containerscanner",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2024-03-18T16:07:55Z",
+        "lastModified": "2026-11-02T13:38:09Z",
+        "metaDataLastUpdated": "2026-12-01T00:08:04.606Z"
       },
       "description": "Deprecated container scanner.",
       "feedbackMechanisms": [
@@ -12453,8 +12706,98 @@
       ],
       "date": {
         "created": "2023-08-28T20:39:31Z",
-        "lastModified": "2026-10-01T10:19:50Z",
-        "metadataLastUpdated": "2026-11-01T00:05:22.178Z"
+        "lastModified": "2026-11-01T06:13:48Z",
+        "metadataLastUpdated": "2026-12-01T00:06:27.738Z"
+      },
+      "description": "The alerter is an application that is passed in alert data.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-alerter/issues",
+      "fismaLevel": "Medium",
+      "group": "CMS",
+      "homepageURL": "",
+      "laborHours": 4741,
+      "languages": [
+        "Python",
+        "HCL",
+        "Makefile",
+        "Dockerfile",
+        "Shell"
+      ],
+      "localisation": false,
+      "longDescription": "The alerter is an application that is passed in alert data.  It will then read in a list of subscription documents from a data source (see below).  The application will combine the alert and relative subscription information and pass it to a sender that will send out a formatted message to wherever it is supposed to go (Slack and email are options).",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-alerter",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-alerter/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projects": [
+        "TMSIS"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-alerter",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "library",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Python",
+        "HCL",
+        "Makefile",
+        "TMSIS",
+        "Alerts"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-alerter/network/dependencies",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2023-08-28T20:39:31Z",
+        "lastModified": "2026-11-01T06:13:48Z",
+        "metadataLastUpdated": "2026-12-01T00:06:27.738Z"
       },
       "description": "The alerter is an application that is passed in alert data.",
       "disclaimerText": "",
@@ -12543,8 +12886,8 @@
       ],
       "date": {
         "created": "2025-06-16T20:07:15Z",
-        "lastModified": "2026-10-16T13:57:37Z",
-        "metadataLastUpdated": "2026-11-01T00:22:25.266Z"
+        "lastModified": "2026-11-01T06:15:22Z",
+        "metadataLastUpdated": "2026-12-01T00:26:12.608Z"
       },
       "description": "Jupyter notebooks that run SQL queries against the TMSIS Bedrock Knowledge Base.",
       "disclaimerText": "",
@@ -12620,6 +12963,180 @@
       ],
       "vcs": "git",
       "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-bedrock-kb/network/dependencies",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2025-06-16T20:07:15Z",
+        "lastModified": "2026-11-01T06:15:22Z",
+        "metadataLastUpdated": "2026-12-01T00:26:12.608Z"
+      },
+      "description": "Jupyter notebooks that run SQL queries against the TMSIS Bedrock Knowledge Base.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-bedrock-kb/issues",
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "homepageURL": "",
+      "laborHours": 9944,
+      "languages": [
+        "Python",
+        "HCL",
+        "Jupyter Notebook",
+        "TypeScript",
+        "JavaScript",
+        "Makefile",
+        "Dockerfile",
+        "Shell"
+      ],
+      "localisation": false,
+      "longDescription": "Jupyter notebooks that run SQL queries against the TMSIS Bedrock Knowledge Base.",
+      "maintenance": "contract",
+      "maturityModelTier": 0,
+      "name": "tmsis-bedrock-kb",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-bedrock-kb/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projects": [
+        "TMSIS"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-bedrock-kb",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/other",
+      "status": "Ideation",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Python",
+        "Jupyter",
+        "SQL",
+        "TMSIS",
+        "CMS"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2023-10-23T15:32:30Z",
+        "lastModified": "2026-10-01T10:25:09Z",
+        "metaDataLastUpdated": "2026-11-01T00:18:39.486Z"
+      },
+      "description": "Runs container scanner (dockle, aws(clair), trivy) and processes outputs.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-container-vulnerability-scanner/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 4353,
+      "languages": [
+        "Python",
+        "HCL",
+        "Shell"
+      ],
+      "localisation": false,
+      "longDescription": "Runs container scanner (dockle, aws(ecr), trivy) and processes outputs. The goal is to organize, sort, and report the summaries in a cohesive manner for the people of concern to quickly identify vulnerabilities.",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-container-vulnerability-scanner",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-container-vulnerability-scanner/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "libraries",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-container-vulnerability-scanner",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "library",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Python",
+        "HCL",
+        "Bash",
+        "Docker",
+        "Vulnerability Scanner",
+        "CMS",
+        "TMSIS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
     },
     {
       "categories": [
@@ -12795,6 +13312,97 @@
     },
     {
       "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-databricks/network/dependencies",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2025-01-22T17:53:40Z",
+        "lastModified": "2026-10-31T21:32:12Z",
+        "metadataLastUpdated": "2026-11-01T00:07:32.065Z"
+      },
+      "description": "Project to manage the Databricks environment for the TMSIS application.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-databricks/issues",
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "homepageURL": "",
+      "laborHours": 43823,
+      "languages": [
+        "Python",
+        "HCL",
+        "Scala",
+        "Jupyter Notebook",
+        "Shell",
+        "Makefile",
+        "Java",
+        "Dockerfile"
+      ],
+      "localisation": false,
+      "longDescription": "Project to manage the Databricks environment for the TMSIS application",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-databricks",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-databricks/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projects": [
+        "TMSIS"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-databricks",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/other",
+      "status": "Release Candidate",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Terraform",
+        "Python",
+        "Jupyter"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
       "SBOM": "https://github.com/Enterprise-CMCS/tmsis-dataguide/network/dependencies",
       "categories": [
         "cloud-management"
@@ -12808,8 +13416,8 @@
       ],
       "date": {
         "created": "2022-02-15T14:44:32Z",
-        "lastModified": "2026-10-20T18:18:40Z",
-        "metadataLastUpdated": "2026-11-01T00:33:35.604Z"
+        "lastModified": "2026-11-12T15:03:57Z",
+        "metadataLastUpdated": "2026-12-01T00:39:55.974Z"
       },
       "description": "Operations Dashboard Dataguide supported by Wagtail, includes the web component for authoring, editing, and reviewing dataguide content.",
       "disclaimerText": "",
@@ -12819,7 +13427,96 @@
       "fismaLevel": "Low",
       "group": "CMS",
       "homepageURL": "",
-      "laborHours": 24290,
+      "laborHours": 24266,
+      "languages": [
+        "JavaScript",
+        "Python",
+        "HTML",
+        "HCL",
+        "CSS",
+        "Shell",
+        "Dockerfile",
+        "SCSS"
+      ],
+      "localisation": false,
+      "longDescription": "Wagtail CMS centralizes TMSIS Data Guide content from multiple sources. Editors manage content via an admin portal. Uses Wagtail Bakery \u0026 Django Bakery to generate and publish static sites to S3. Data Guide V3 and V4 are maintained in separate folders; updates must be applied to both as needed.",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-dataguide",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-dataguide/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projects": [
+        "TMSIS"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "website",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-dataguide",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/web",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "tmsis"
+      ],
+      "userInput": true,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-dataguide/network/dependencies",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2022-02-15T14:44:32Z",
+        "lastModified": "2026-11-12T15:03:57Z",
+        "metadataLastUpdated": "2026-12-01T00:39:55.974Z"
+      },
+      "description": "Operations Dashboard Dataguide supported by Wagtail, includes the web component for authoring, editing, and reviewing dataguide content.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-dataguide/issues",
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "homepageURL": "",
+      "laborHours": 24266,
       "languages": [
         "JavaScript",
         "Python",
@@ -12893,8 +13590,82 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2023-10-23T20:56:13Z",
-        "lastModified": "2026-10-01T15:34:47Z",
-        "metaDataLastUpdated": "2026-11-01T00:12:10.794Z"
+        "lastModified": "2026-11-10T21:31:14Z",
+        "metaDataLastUpdated": "2026-12-01T00:12:59.741Z"
+      },
+      "description": "systems diagrams for TMSIS.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-diagrams/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 2209,
+      "languages": [],
+      "localisation": false,
+      "longDescription": "Various diagrams for TMSIS including the engineering diagrams used in Confluence.",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-diagrams",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-diagrams/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "data",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-diagrams",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/other",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "drawio",
+        "System Diagrams",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2023-10-23T20:56:13Z",
+        "lastModified": "2026-11-10T21:31:14Z",
+        "metaDataLastUpdated": "2026-12-01T00:12:59.741Z"
       },
       "description": "systems diagrams for TMSIS.",
       "feedbackMechanisms": [
@@ -12967,8 +13738,88 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2023-05-03T19:49:39Z",
-        "lastModified": "2026-10-08T14:11:14Z",
-        "metaDataLastUpdated": "2026-11-01T00:35:13.971Z"
+        "lastModified": "2026-11-02T13:37:39Z",
+        "metaDataLastUpdated": "2026-12-01T00:42:40.425Z"
+      },
+      "description": "The Dispatcher component runs in the background continously responding to async events within the TMSIS application.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-dispatcher/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 9814,
+      "languages": [
+        "Python",
+        "Shell",
+        "HCL",
+        "Makefile",
+        "Dockerfile"
+      ],
+      "localisation": false,
+      "longDescription": "The Dispatcher component runs in the background continously responding to async events within the TMSIS application.",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-dispatcher",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-dispatcher/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-dispatcher",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/other",
+      "status": "Archival",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Basic",
+        "Python",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2023-05-03T19:49:39Z",
+        "lastModified": "2026-11-02T13:37:39Z",
+        "metaDataLastUpdated": "2026-12-01T00:42:40.425Z"
       },
       "description": "The Dispatcher component runs in the background continously responding to async events within the TMSIS application.",
       "feedbackMechanisms": [
@@ -13051,8 +13902,8 @@
       ],
       "date": {
         "created": "2025-01-28T18:17:30Z",
-        "lastModified": "2026-10-08T21:58:25Z",
-        "metadataLastUpdated": "2026-11-01T00:26:37.614Z"
+        "lastModified": "2026-11-11T22:40:56Z",
+        "metadataLastUpdated": "2026-12-01T00:31:18.063Z"
       },
       "description": "The ETL program processes files from the Mathematica team and updates the Data Quality Tool database with the new data.",
       "disclaimerText": "",
@@ -13062,7 +13913,99 @@
       "fismaLevel": "Medium",
       "group": "CMS",
       "homepageURL": "",
-      "laborHours": 7266,
+      "laborHours": 7298,
+      "languages": [
+        "C#",
+        "HCL",
+        "Python",
+        "Dockerfile",
+        "Makefile",
+        "PowerShell",
+        "Shell"
+      ],
+      "localisation": false,
+      "longDescription": "The ETL program processes files from the Mathematica DQM team and updates the Data Quality Tool database with the new data.",
+      "maintenance": "contract",
+      "maturityModelTier": 3,
+      "name": "tmsis-dqt-etl",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-dqt-etl/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "windows",
+        "linux",
+        "other"
+      ],
+      "projects": [
+        "TMSIS"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-dqt-etl",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/web",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "C#",
+        "Terraform",
+        "Mathematica",
+        "TMSIS",
+        "CMS"
+      ],
+      "userInput": true,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-dqt-etl/network/dependencies",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2025-01-28T18:17:30Z",
+        "lastModified": "2026-11-11T22:40:56Z",
+        "metadataLastUpdated": "2026-12-01T00:31:18.063Z"
+      },
+      "description": "The ETL program processes files from the Mathematica team and updates the Data Quality Tool database with the new data.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-dqt-etl/issues",
+      "fismaLevel": "Medium",
+      "group": "CMS",
+      "homepageURL": "",
+      "laborHours": 7298,
       "languages": [
         "C#",
         "HCL",
@@ -13143,8 +14086,8 @@
       ],
       "date": {
         "created": "2025-01-23T15:39:51Z",
-        "lastModified": "2026-10-27T13:23:43Z",
-        "metadataLastUpdated": "2026-11-01T00:23:21.231Z"
+        "lastModified": "2026-11-01T06:15:07Z",
+        "metadataLastUpdated": "2026-12-01T00:27:28.023Z"
       },
       "description": "T-MSIS Data Quality Measures Threshold is used to upload a spreadsheet that represents updates to the T-MSIS data quality measures metadata (called a thresholds file).",
       "disclaimerText": "",
@@ -13154,7 +14097,88 @@
       "fismaLevel": "",
       "group": "",
       "homepageURL": "",
-      "laborHours": 4818,
+      "laborHours": 4856,
+      "languages": [
+        "C#",
+        "Shell"
+      ],
+      "localisation": false,
+      "longDescription": "T-MSIS Data Quality Measures Threshold is used to upload a spreadsheet that represents updates to the T-MSIS data quality measures metadata (called a thresholds file).",
+      "maintenance": "contract",
+      "maturityModelTier": 0,
+      "name": "tmsis-dqt-measures",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-dqt-measures/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": [
+          "governmentWideReuse"
+        ]
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projects": [],
+      "relatedCode": [],
+      "repositoryHost": "github",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-dqt-measures",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "library",
+      "status": "Production",
+      "subsetInHealthcare": [],
+      "systems": [],
+      "tags": {
+        "0": "C#",
+        "1": "TMSIS",
+        "2": "CMS",
+        "3": "SQL"
+      },
+      "userInput": false,
+      "userType": [],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-dqt-measures/network/dependencies",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2025-01-23T15:39:51Z",
+        "lastModified": "2026-11-01T06:15:07Z",
+        "metadataLastUpdated": "2026-12-01T00:27:28.023Z"
+      },
+      "description": "T-MSIS Data Quality Measures Threshold is used to upload a spreadsheet that represents updates to the T-MSIS data quality measures metadata (called a thresholds file).",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-dqt-measures/issues",
+      "fismaLevel": "",
+      "group": "",
+      "homepageURL": "",
+      "laborHours": 4856,
       "languages": [
         "C#",
         "Shell"
@@ -13224,8 +14248,8 @@
       ],
       "date": {
         "created": "2025-01-22T17:55:34Z",
-        "lastModified": "2026-10-30T18:45:47Z",
-        "metadataLastUpdated": "2026-11-01T00:35:34.339Z"
+        "lastModified": "2026-11-11T21:26:13Z",
+        "metadataLastUpdated": "2026-12-01T00:42:28.815Z"
       },
       "description": "This repository contains frontend for the Data Quality Tool application.",
       "disclaimerText": "",
@@ -13235,7 +14259,7 @@
       "fismaLevel": "Low",
       "group": "CMS",
       "homepageURL": "",
-      "laborHours": 26111,
+      "laborHours": 26131,
       "languages": [
         "TypeScript",
         "HTML",
@@ -13319,8 +14343,8 @@
       ],
       "date": {
         "created": "2025-01-22T17:52:01Z",
-        "lastModified": "2026-10-23T20:42:33Z",
-        "metadataLastUpdated": "2026-11-01T00:25:01.440Z"
+        "lastModified": "2026-11-11T21:25:47Z",
+        "metadataLastUpdated": "2026-12-01T00:29:42.192Z"
       },
       "description": "DQT WebService is a web service that provides access to the Data Quality Tool (DQT) database.",
       "disclaimerText": "",
@@ -13330,7 +14354,103 @@
       "fismaLevel": "Low",
       "group": "CMS",
       "homepageURL": "",
-      "laborHours": 11427,
+      "laborHours": 11438,
+      "languages": [
+        "C#",
+        "HCL",
+        "Shell",
+        "TSQL",
+        "HTML",
+        "Python",
+        "Dockerfile",
+        "Makefile",
+        "Mermaid",
+        "CSS"
+      ],
+      "localisation": false,
+      "longDescription": "DQT Web Services is a Web API service that provides access to Data Quality Tool (DQT) data. It allows users to query and retrieve data from the DQT database, which contains information about the quality of Medicaid and CHIP data submitted by states.",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-dqt-webservices",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-dqt-webservices/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projects": [
+        "TMSIS"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-dqt-webservices",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/web",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "C#",
+        "Terraform",
+        "TSQL",
+        "Go",
+        "TMSIS",
+        "CMS"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-dqt-webservices/network/dependencies",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2025-01-22T17:52:01Z",
+        "lastModified": "2026-11-11T21:25:47Z",
+        "metadataLastUpdated": "2026-12-01T00:29:42.192Z"
+      },
+      "description": "DQT WebService is a web service that provides access to the Data Quality Tool (DQT) database.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-dqt-webservices/issues",
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "homepageURL": "",
+      "laborHours": 11438,
       "languages": [
         "C#",
         "HCL",
@@ -13478,6 +14598,156 @@
       "userType": [
         "government"
       ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-dumps-deltas/network/dependencies",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2026-09-29T17:04:17Z",
+        "lastModified": "2026-10-29T15:58:23Z",
+        "metadataLastUpdated": "2026-11-01T00:09:17.861Z"
+      },
+      "description": "Extract and generate T-MSIS delta files for downstream data users.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-dumps-deltas/issues",
+      "fismaLevel": "moderate",
+      "group": "CMS",
+      "homepageURL": "",
+      "laborHours": 1958,
+      "languages": [
+        "HCL",
+        "Shell"
+      ],
+      "localisation": false,
+      "longDescription": "T-MSIS Database Dumps Deltas - Extract and generate T-MSIS Deltas files to share T-MSIS Medicaid states data submitted and processed monthly with downstream data users.",
+      "maintenance": "contract",
+      "maturityModelTier": 0,
+      "name": "tmsis-dumps-deltas",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-dumps-deltas/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": [
+          "governmentWideReuse"
+        ]
+      },
+      "platforms": [],
+      "projects": [
+        "TMSIS"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "data",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-dumps-deltas",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/backend",
+      "status": "Development",
+      "subsetInHealthcare": [
+        "operational",
+        "medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "tmsis"
+      ],
+      "userInput": false,
+      "userType": [
+        "government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-eft/network/dependencies",
+      "categories": [],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2026-10-22T14:24:49Z",
+        "lastModified": "2026-10-30T16:37:54Z",
+        "metadataLastUpdated": "2026-11-01T00:41:41.421Z"
+      },
+      "description": "Secure transfer of T-MSIS data files between authorized systems and data users.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-eft/issues",
+      "fismaLevel": "moderate",
+      "group": "CMS",
+      "homepageURL": "",
+      "laborHours": 1908,
+      "languages": [
+        "HCL"
+      ],
+      "localisation": false,
+      "longDescription": "T-MSIS Electronic File Transfer (EFT) supports the secure transfer of T-MSIS data files between authorized systems and data users, with supporting deployment and platform automation.",
+      "maintenance": "contract",
+      "maturityModelTier": 0,
+      "name": "tmsis-eft",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": []
+      },
+      "platforms": [],
+      "projects": [
+        "TMSIS"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-eft",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/backend",
+      "status": "Development",
+      "subsetInHealthcare": [],
+      "systems": [],
+      "tags": [],
+      "userInput": false,
+      "userType": [],
       "vcs": "git",
       "version": ""
     },
@@ -13637,6 +14907,92 @@
       "vcs": "git"
     },
     {
+      "app_id": "tmsis-infra",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2023-04-14T12:45:54Z",
+        "lastModified": "2026-10-30T20:35:24Z",
+        "metaDataLastUpdated": "2026-11-01T00:33:24.335Z"
+      },
+      "description": "A place for the Infrastructure as code to live for TMSIS project",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-infra/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 12619,
+      "languages": [
+        "HCL",
+        "Python",
+        "Smarty",
+        "Dockerfile",
+        "Shell",
+        "Go Template",
+        "JavaScript",
+        "Makefile"
+      ],
+      "localisation": false,
+      "longDescription": "This repository contains terragrunt and terraform modules for TMSIS infrastructure as well as container definitions for clamav-scan and github-runner",
+      "maintenance": "contract",
+      "maturityModelTier": 3,
+      "name": "tmsis-infra",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-infra/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-infra",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/backend",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Terragrunt",
+        "Terraform",
+        "Python",
+        "Docker",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
       "categories": [],
       "contact": {
         "email": "",
@@ -13645,8 +15001,69 @@
       "contractNumber": "",
       "date": {
         "created": "2023-05-02T22:43:25Z",
-        "lastModified": "2026-10-01T17:51:34Z",
-        "metaDataLastUpdated": "2026-11-01T00:37:48.304Z"
+        "lastModified": "2026-11-01T06:13:35Z",
+        "metaDataLastUpdated": "2026-12-01T00:44:42.295Z"
+      },
+      "description": "TMSIS ingest and file-processing pipelines",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-ingest/issues"
+      ],
+      "fismaLevel": "",
+      "group": "",
+      "laborHours": 29938,
+      "languages": [
+        "Java",
+        "Thrift",
+        "Groovy"
+      ],
+      "localisation": false,
+      "longDescription": "",
+      "maintenance": "",
+      "maturityModelTier": 0,
+      "name": "tmsis-ingest",
+      "organization": "",
+      "permissions": {
+        "exemptionText": "",
+        "license": [
+          {
+            "URL": "",
+            "name": ""
+          }
+        ],
+        "usageType": ""
+      },
+      "platforms": [],
+      "projectURL": "",
+      "projects": [],
+      "repositoryHost": "github",
+      "repositoryType": "",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-ingest",
+      "repositoryVisibility": "",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "softwareType": "",
+      "status": "",
+      "subsetInHealthcare": [],
+      "systems": [],
+      "tags": [],
+      "upstream": "",
+      "userInput": false,
+      "userType": [],
+      "vcs": "git"
+    },
+    {
+      "categories": [],
+      "contact": {
+        "email": "",
+        "name": ""
+      },
+      "contractNumber": "",
+      "date": {
+        "created": "2023-05-02T22:43:25Z",
+        "lastModified": "2026-11-01T06:13:35Z",
+        "metaDataLastUpdated": "2026-12-01T00:44:42.295Z"
       },
       "description": "TMSIS ingest and file-processing pipelines",
       "feedbackMechanisms": [
@@ -13708,8 +15125,83 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2021-10-18T15:00:32Z",
-        "lastModified": "2026-10-01T17:52:08Z",
-        "metaDataLastUpdated": "2026-11-01T00:35:37.111Z"
+        "lastModified": "2026-11-01T06:13:07Z",
+        "metaDataLastUpdated": "2026-12-01T00:41:48.411Z"
+      },
+      "description": "IQ Metrics in file processing pipeline implemented by spark",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-iq-metrics/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 4544,
+      "languages": [
+        "Scala",
+        "Java"
+      ],
+      "localisation": false,
+      "longDescription": "IQ Metrics in file processing pipeline implemented by spark",
+      "maintenance": "contract",
+      "maturityModelTier": 3,
+      "name": "tmsis-iq-metrics",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-iq-metrics/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-iq-metrics",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/web",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicare"
+      ],
+      "systems": [],
+      "tags": [
+        "Scala",
+        "Java"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2021-10-18T15:00:32Z",
+        "lastModified": "2026-11-01T06:13:07Z",
+        "metaDataLastUpdated": "2026-12-01T00:41:48.411Z"
       },
       "description": "IQ Metrics in file processing pipeline implemented by spark",
       "feedbackMechanisms": [
@@ -13857,6 +15349,90 @@
       "vcs": "git"
     },
     {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2023-04-06T16:46:55Z",
+        "lastModified": "2026-10-27T20:09:06Z",
+        "metaDataLastUpdated": "2026-11-01T00:35:59.747Z"
+      },
+      "description": "Jenkins Job Definitions and Scripts",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-jenkins/issues"
+      ],
+      "fismaLevel": "High",
+      "group": "CMS",
+      "laborHours": 12958,
+      "languages": [
+        "Java",
+        "Thrift",
+        "Python",
+        "Groovy",
+        "Shell",
+        "Dockerfile"
+      ],
+      "localisation": false,
+      "longDescription": "Jenkins Job Definitions and Scripts for TMSIS",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-jenkins",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-jenkins/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-jenkins",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/backend",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Python",
+        "Groovy",
+        "Terraform",
+        "Bash",
+        "Jenkins",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
       "AIUseCaseID": "0",
       "SBOM": "https://github.com/Enterprise-CMCS/tmsis-mwaa/network/dependencies",
       "categories": [],
@@ -13867,8 +15443,8 @@
       "contractNumber": [],
       "date": {
         "created": "2025-05-22T15:50:32Z",
-        "lastModified": "2026-10-29T00:58:48Z",
-        "metadataLastUpdated": "2026-11-01T00:32:33.641Z"
+        "lastModified": "2026-11-11T02:46:12Z",
+        "metadataLastUpdated": "2026-12-01T00:37:44.819Z"
       },
       "description": "Project for Airflow MWAA POC",
       "disclaimerText": "",
@@ -13878,7 +15454,76 @@
       "fismaLevel": "",
       "group": "",
       "homepageURL": "",
-      "laborHours": 10410,
+      "laborHours": 11340,
+      "languages": [
+        "Python",
+        "HCL",
+        "Shell",
+        "Makefile",
+        "PowerShell"
+      ],
+      "localisation": false,
+      "longDescription": "",
+      "maintenance": "",
+      "maturityModelTier": 0,
+      "name": "tmsis-mwaa",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": []
+      },
+      "platforms": [],
+      "projects": [],
+      "relatedCode": [],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-mwaa",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "",
+      "status": "",
+      "subsetInHealthcare": [],
+      "systems": [],
+      "tags": [],
+      "userInput": false,
+      "userType": [],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-mwaa/network/dependencies",
+      "categories": [],
+      "contact": {
+        "email": "",
+        "name": ""
+      },
+      "contractNumber": [],
+      "date": {
+        "created": "2025-05-22T15:50:32Z",
+        "lastModified": "2026-11-11T02:46:12Z",
+        "metadataLastUpdated": "2026-12-01T00:37:44.819Z"
+      },
+      "description": "Project for Airflow MWAA POC",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-mwaa/issues",
+      "fismaLevel": "",
+      "group": "",
+      "homepageURL": "",
+      "laborHours": 11340,
       "languages": [
         "Python",
         "HCL",
@@ -13936,8 +15581,108 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2018-07-20T02:52:16Z",
-        "lastModified": "2026-10-01T18:22:42Z",
-        "metaDataLastUpdated": "2026-11-01T00:09:55.733Z"
+        "lastModified": "2026-11-02T13:37:14Z",
+        "metaDataLastUpdated": "2026-12-01T00:10:05.703Z"
+      },
+      "description": "Experimental code and handy common snippets for AREMAC, T-MSIS and related projects",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-nonprod-scratch/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 83703,
+      "languages": [
+        "JavaScript",
+        "Jupyter Notebook",
+        "Python",
+        "CSS",
+        "VBA",
+        "HTML",
+        "HCL",
+        "Shell",
+        "Java",
+        "Mermaid",
+        "Dockerfile",
+        "Groovy",
+        "Scala",
+        "Rich Text Format",
+        "SCSS",
+        "Go",
+        "Ruby",
+        "Makefile",
+        "Go Template",
+        "TypeScript",
+        "Smarty"
+      ],
+      "localisation": false,
+      "longDescription": "Experimental code and handy common snippets",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-nonprod-scratch",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-nonprod-scratch/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-nonprod-scratch",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/other",
+      "status": "Development",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "JavaScript",
+        "Jupyter",
+        "Python",
+        "CSS",
+        "VBA",
+        "HTML",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2018-07-20T02:52:16Z",
+        "lastModified": "2026-11-02T13:37:14Z",
+        "metaDataLastUpdated": "2026-12-01T00:10:05.703Z"
       },
       "description": "Experimental code and handy common snippets for AREMAC, T-MSIS and related projects",
       "feedbackMechanisms": [
@@ -14036,8 +15781,89 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2024-08-27T12:15:57Z",
-        "lastModified": "2026-10-01T18:23:48Z",
-        "metaDataLastUpdated": "2026-11-01T00:37:14.609Z"
+        "lastModified": "2026-11-01T06:14:39Z",
+        "metaDataLastUpdated": "2026-12-01T00:43:12.399Z"
+      },
+      "description": "This project is a Python-based API that leverages FastAPI for building web services.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-oba-api/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 5081,
+      "languages": [
+        "HCL",
+        "HTML",
+        "Python",
+        "Makefile",
+        "Shell"
+      ],
+      "localisation": false,
+      "longDescription": "This project, tmsis-oba-api, is a Python-based API that leverages FastAPI for building web services.",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-oba-api",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-oba-api/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-oba-api",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/web",
+      "status": "Development",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Terraform",
+        "Python",
+        "TMSIS",
+        "FastAPI",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2024-08-27T12:15:57Z",
+        "lastModified": "2026-11-01T06:14:39Z",
+        "metaDataLastUpdated": "2026-12-01T00:43:12.399Z"
       },
       "description": "This project is a Python-based API that leverages FastAPI for building web services.",
       "feedbackMechanisms": [
@@ -14117,8 +15943,93 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2023-05-03T19:45:18Z",
-        "lastModified": "2026-10-01T18:26:50Z",
-        "metaDataLastUpdated": "2026-11-01T00:16:21.395Z"
+        "lastModified": "2026-11-02T13:37:33Z",
+        "metaDataLastUpdated": "2026-12-01T00:18:21.426Z"
+      },
+      "description": "The OD component serves the TMSIS dashboard within the TMSIS application.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-od/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 76498,
+      "languages": [
+        "HTML",
+        "Python",
+        "JavaScript",
+        "HCL",
+        "CSS",
+        "Shell",
+        "SCSS",
+        "Dockerfile"
+      ],
+      "localisation": false,
+      "longDescription": "The OD component serves the TMSIS dashboard within the TMSIS application.",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-od",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-od/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-od",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/web",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Python",
+        "HTML/CSS",
+        "Javascript",
+        "Terraform",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2023-05-03T19:45:18Z",
+        "lastModified": "2026-11-02T13:37:33Z",
+        "metaDataLastUpdated": "2026-12-01T00:18:21.426Z"
       },
       "description": "The OD component serves the TMSIS dashboard within the TMSIS application.",
       "feedbackMechanisms": [
@@ -14277,9 +16188,85 @@
       },
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
+        "created": "2023-10-30T15:30:35Z",
+        "lastModified": "2026-11-02T13:38:03Z",
+        "metaDataLastUpdated": "2026-12-01T00:45:12.970Z"
+      },
+      "description": "OD Tests for TMSIS",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-od-tests/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 7476,
+      "languages": [
+        "Python",
+        "CSS"
+      ],
+      "localisation": false,
+      "longDescription": "OD Tests for TMSIS",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-od-tests",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-od-tests/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-od-tests",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/other",
+      "status": "Development",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Python",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
         "created": "2024-05-09T14:37:56Z",
-        "lastModified": "2026-10-26T15:14:21Z",
-        "metaDataLastUpdated": "2026-11-01T00:16:10.218Z"
+        "lastModified": "2026-11-04T18:55:32Z",
+        "metaDataLastUpdated": "2026-12-01T00:17:47.665Z"
       },
       "description": "A collection of common github actions for pipelines.",
       "feedbackMechanisms": [
@@ -14287,7 +16274,83 @@
       ],
       "fismaLevel": "Low",
       "group": "CMS",
-      "laborHours": 16945,
+      "laborHours": 16950,
+      "languages": [
+        "TypeScript",
+        "JavaScript"
+      ],
+      "localisation": false,
+      "longDescription": "This contains a variety of pipeline action runners such as; container-deploy, container-scanner, linters, notify-slack, run-all-linters, sonarqube",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-pipeline-actions",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-pipeline-actions/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "libraries",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-pipeline-actions",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "library",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "JavaScript",
+        "Github Actions",
+        "TypeScript"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2024-05-09T14:37:56Z",
+        "lastModified": "2026-11-04T18:55:32Z",
+        "metaDataLastUpdated": "2026-12-01T00:17:47.665Z"
+      },
+      "description": "A collection of common github actions for pipelines.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-pipeline-actions/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 16950,
       "languages": [
         "TypeScript",
         "JavaScript"
@@ -14354,8 +16417,83 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2022-06-06T21:56:11Z",
-        "lastModified": "2026-10-01T18:35:58Z",
-        "metaDataLastUpdated": "2026-11-01T00:37:21.218Z"
+        "lastModified": "2026-11-01T06:13:19Z",
+        "metaDataLastUpdated": "2026-12-01T00:44:16.255Z"
+      },
+      "description": "TMSIS scala code for provider-link-key",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-provider-link-key/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 2838,
+      "languages": [
+        "Scala"
+      ],
+      "localisation": false,
+      "longDescription": "This contains a variety of pipeline action runners such as; container-deploy, container-scanner, linters, notify-slack, run-all-linters, sonarqube",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-provider-link-key",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-provider-link-key/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "applicaiton",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-provider-link-key",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/backend",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Scala",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2022-06-06T21:56:11Z",
+        "lastModified": "2026-11-01T06:13:19Z",
+        "metaDataLastUpdated": "2026-12-01T00:44:16.255Z"
       },
       "description": "TMSIS scala code for provider-link-key",
       "feedbackMechanisms": [
@@ -14433,8 +16571,8 @@
       ],
       "date": {
         "created": "2021-02-05T21:49:41Z",
-        "lastModified": "2026-10-28T16:32:38Z",
-        "metadataLastUpdated": "2026-11-01T00:35:39.627Z"
+        "lastModified": "2026-11-09T14:51:59Z",
+        "metadataLastUpdated": "2026-12-01T00:43:26.613Z"
       },
       "description": "Receipt and Control is the system for receiving and processing new T-MSIS files in S3.",
       "disclaimerText": "",
@@ -14444,13 +16582,99 @@
       "fismaLevel": "Low",
       "group": "CMS",
       "homepageURL": "",
-      "laborHours": 7583,
+      "laborHours": 7595,
       "languages": [
         "Python",
         "Java",
         "HCL",
-        "Dockerfile",
-        "Shell"
+        "Shell",
+        "Dockerfile"
+      ],
+      "localisation": false,
+      "longDescription": "Receipt and Control is the system for detecting new T-MSIS files in S3. It then ingests them into the system for later processing and generates ACK reports. The reports verify the basic formatting of the file and send back information about the file that was received to the state that submitted it.",
+      "maintenance": "contract",
+      "maturityModelTier": 2,
+      "name": "tmsis-rc-docker",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-rc-docker/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projects": [
+        "TMSIS"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "data",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-rc-docker",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/backend",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "tmsis"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-rc-docker/network/dependencies",
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": [
+        "47QTCA19D00KH: 75FCMC22F0123"
+      ],
+      "date": {
+        "created": "2021-02-05T21:49:41Z",
+        "lastModified": "2026-11-09T14:51:59Z",
+        "metadataLastUpdated": "2026-12-01T00:43:26.613Z"
+      },
+      "description": "Receipt and Control is the system for receiving and processing new T-MSIS files in S3.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-rc-docker/issues",
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "homepageURL": "",
+      "laborHours": 7595,
+      "languages": [
+        "Python",
+        "Java",
+        "HCL",
+        "Shell",
+        "Dockerfile"
       ],
       "localisation": false,
       "longDescription": "Receipt and Control is the system for detecting new T-MSIS files in S3. It then ingests them into the system for later processing and generates ACK reports. The reports verify the basic formatting of the file and send back information about the file that was received to the state that submitted it.",
@@ -14515,8 +16739,81 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2024-05-28T18:10:14Z",
-        "lastModified": "2026-10-01T18:34:47Z",
-        "metaDataLastUpdated": "2026-11-01T00:10:57.194Z"
+        "lastModified": "2026-11-02T13:38:27Z",
+        "metaDataLastUpdated": "2026-12-01T00:11:10.906Z"
+      },
+      "description": "This repository incorporates the Security Hub GitHub Action to automate the syncing process of Jira tickets with AWS Security Hub.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-security-hub/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 1483,
+      "languages": [],
+      "localisation": false,
+      "longDescription": "This repository incorporates the Security Hub GitHub Action to automate the syncing process of Jira tickets with AWS Security Hub.",
+      "maintenance": "contract",
+      "maturityModelTier": 0,
+      "name": "tmsis-security-hub",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-security-hub/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-security-hub",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/other",
+      "status": "Release Candidate",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Github Actions",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2024-05-28T18:10:14Z",
+        "lastModified": "2026-11-02T13:38:27Z",
+        "metaDataLastUpdated": "2026-12-01T00:11:10.906Z"
       },
       "description": "This repository incorporates the Security Hub GitHub Action to automate the syncing process of Jira tickets with AWS Security Hub.",
       "feedbackMechanisms": [
@@ -14588,8 +16885,85 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2024-09-10T16:18:57Z",
-        "lastModified": "2026-10-01T18:38:22Z",
-        "metaDataLastUpdated": "2026-11-01T00:16:36.075Z"
+        "lastModified": "2026-11-01T06:14:45Z",
+        "metaDataLastUpdated": "2026-12-01T00:19:16.782Z"
+      },
+      "description": "This repository contain scripts that integrates with AWS Security Hub and Jira.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-security-hub-jira-reporter/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 2741,
+      "languages": [
+        "Python",
+        "HCL"
+      ],
+      "localisation": false,
+      "longDescription": "This repository contain scripts that integrates with AWS Security Hub and Jira. Currently, it retrieves findings from AWS Security Hub, filters them based on specific criteria, and creates or updates Jira issues accordingly.",
+      "maintenance": "contract",
+      "maturityModelTier": 1,
+      "name": "tmsis-security-hub-jira-reporter",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-security-hub-jira-reporter/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-security-hub-jira-reporter",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/backend",
+      "status": "Release Candidate",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Python",
+        "Terraform",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2024-09-10T16:18:57Z",
+        "lastModified": "2026-11-01T06:14:45Z",
+        "metaDataLastUpdated": "2026-12-01T00:19:16.782Z"
       },
       "description": "This repository contain scripts that integrates with AWS Security Hub and Jira.",
       "feedbackMechanisms": [
@@ -14665,8 +17039,8 @@
       "contractNumber": [],
       "date": {
         "created": "2025-11-26T13:35:41Z",
-        "lastModified": "2026-10-30T16:09:58Z",
-        "metadataLastUpdated": "2026-11-01T00:05:48.733Z"
+        "lastModified": "2026-11-01T06:15:27Z",
+        "metadataLastUpdated": "2026-12-01T00:05:45.765Z"
       },
       "description": "TMSIS Synthetic Data Generation",
       "disclaimerText": "",
@@ -14676,7 +17050,78 @@
       "fismaLevel": "",
       "group": "",
       "homepageURL": "",
-      "laborHours": 2322,
+      "laborHours": 2330,
+      "languages": [
+        "Python"
+      ],
+      "localisation": false,
+      "longDescription": "This script generates synthetic data for the TMSIS (Transmittal Medicaid Statistical Information System) database",
+      "maintenance": "",
+      "maturityModelTier": 0,
+      "name": "tmsis-synthetic-data",
+      "organization": "",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "license": [
+          {
+            "URL": "",
+            "name": ""
+          }
+        ],
+        "licenses": [
+          {
+            "URL": "",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": ""
+      },
+      "platforms": [],
+      "projects": [],
+      "relatedCode": [],
+      "repositoryHost": "github",
+      "repositoryType": "",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-synthetic-data",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "",
+      "status": "",
+      "subsetInHealthcare": [],
+      "systems": [],
+      "tags": [],
+      "userInput": false,
+      "userType": [],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/tmsis-synthetic-data/network/dependencies",
+      "categories": [],
+      "contact": {
+        "email": "",
+        "name": ""
+      },
+      "contractNumber": [],
+      "date": {
+        "created": "2025-11-26T13:35:41Z",
+        "lastModified": "2026-11-01T06:15:27Z",
+        "metadataLastUpdated": "2026-12-01T00:05:45.765Z"
+      },
+      "description": "TMSIS Synthetic Data Generation",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/tmsis-synthetic-data/issues",
+      "fismaLevel": "",
+      "group": "",
+      "homepageURL": "",
+      "laborHours": 2330,
       "languages": [
         "Python"
       ],
@@ -14736,8 +17181,8 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2024-05-07T16:23:38Z",
-        "lastModified": "2026-10-27T19:15:07Z",
-        "metaDataLastUpdated": "2026-11-01T00:25:09.592Z"
+        "lastModified": "2026-11-07T00:50:18Z",
+        "metaDataLastUpdated": "2026-12-01T00:29:35.624Z"
       },
       "description": "A tests for file processing in TMSIS.",
       "feedbackMechanisms": [
@@ -14745,7 +17190,86 @@
       ],
       "fismaLevel": "Low",
       "group": "CMS",
-      "laborHours": 31571,
+      "laborHours": 34452,
+      "languages": [
+        "Python",
+        "HCL",
+        "Makefile",
+        "Shell"
+      ],
+      "localisation": false,
+      "longDescription": "This repository contains tests for file processing in TMSIS. It is used to ensure that the file processing system works correctly and efficiently.",
+      "maintenance": "contract",
+      "maturityModelTier": 3,
+      "name": "tmsis-test-file-processing",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-test-file-processing/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "tools",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-test-file-processing",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "standalone/other",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Python",
+        "Terraform",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2024-05-07T16:23:38Z",
+        "lastModified": "2026-11-07T00:50:18Z",
+        "metaDataLastUpdated": "2026-12-01T00:29:35.624Z"
+      },
+      "description": "A tests for file processing in TMSIS.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-test-file-processing/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 34452,
       "languages": [
         "Python",
         "HCL",
@@ -14815,8 +17339,8 @@
       "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
       "date": {
         "created": "2023-10-23T20:56:51Z",
-        "lastModified": "2026-10-30T18:53:12Z",
-        "metaDataLastUpdated": "2026-11-01T00:04:58.216Z"
+        "lastModified": "2026-11-12T00:38:44Z",
+        "metaDataLastUpdated": "2026-12-01T00:04:25.698Z"
       },
       "description": "A collection of terraform modules for TMSIS.",
       "feedbackMechanisms": [
@@ -14824,7 +17348,85 @@
       ],
       "fismaLevel": "Low",
       "group": "CMS",
-      "laborHours": 4913,
+      "laborHours": 5553,
+      "languages": [
+        "HCL",
+        "Python",
+        "Shell"
+      ],
+      "localisation": false,
+      "longDescription": "This repository contains a collection of Terraform modules used in the TMSIS project. These modules are designed to facilitate the deployment and management of infrastructure resources in a consistent and reusable manner.",
+      "maintenance": "contract",
+      "maturityModelTier": 3,
+      "name": "tmsis-tf-modules",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/tmsis-tf-modules/blob/main/README.md",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "mac",
+        "linux",
+        "other"
+      ],
+      "projectURL": "",
+      "projects": [
+        "TMSIS"
+      ],
+      "repositoryHost": "github.com/CMS-Enterprise",
+      "repositoryType": "libraries",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis-tf-modules",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "forks": 0
+      },
+      "softwareType": "library",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "Terraform",
+        "Python",
+        "TMSIS",
+        "CMS"
+      ],
+      "upstream": "",
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "categories": [
+        "cloud-management"
+      ],
+      "contact": {
+        "email": "cms_IT_service_desk@cms.hhs.gov",
+        "name": ""
+      },
+      "contractNumber": "47QTCA19D00KH: 75FCMC22F0123",
+      "date": {
+        "created": "2023-10-23T20:56:51Z",
+        "lastModified": "2026-11-12T00:38:44Z",
+        "metaDataLastUpdated": "2026-12-01T00:04:25.698Z"
+      },
+      "description": "A collection of terraform modules for TMSIS.",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis-tf-modules/issues"
+      ],
+      "fismaLevel": "Low",
+      "group": "CMS",
+      "laborHours": 5553,
       "languages": [
         "HCL",
         "Python",
@@ -14891,8 +17493,71 @@
       "contractNumber": "",
       "date": {
         "created": "2018-04-04T23:32:47Z",
-        "lastModified": "2026-10-01T18:44:48Z",
-        "metaDataLastUpdated": "2026-11-01T00:16:39.892Z"
+        "lastModified": "2026-11-01T06:12:51Z",
+        "metaDataLastUpdated": "2026-12-01T00:17:39.940Z"
+      },
+      "description": "Regression Testing Framework for the T-MSIS Project",
+      "feedbackMechanisms": [
+        "https://github.com/Enterprise-CMCS/tmsis_regression_tests/issues"
+      ],
+      "fismaLevel": "",
+      "group": "",
+      "laborHours": 9853,
+      "languages": [
+        "Python",
+        "HTML",
+        "Groovy",
+        "Shell",
+        "Dockerfile"
+      ],
+      "localisation": false,
+      "longDescription": "",
+      "maintenance": "",
+      "maturityModelTier": 0,
+      "name": "tmsis_regression_tests",
+      "organization": "",
+      "permissions": {
+        "exemptionText": "",
+        "license": [
+          {
+            "URL": "",
+            "name": ""
+          }
+        ],
+        "usageType": ""
+      },
+      "platforms": [],
+      "projectURL": "",
+      "projects": [],
+      "repositoryHost": "github",
+      "repositoryType": "",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/tmsis_regression_tests",
+      "repositoryVisibility": "",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "softwareType": "",
+      "status": "",
+      "subsetInHealthcare": [],
+      "systems": [],
+      "tags": [],
+      "upstream": "",
+      "userInput": false,
+      "userType": [],
+      "vcs": "git"
+    },
+    {
+      "categories": [],
+      "contact": {
+        "email": "",
+        "name": ""
+      },
+      "contractNumber": "",
+      "date": {
+        "created": "2018-04-04T23:32:47Z",
+        "lastModified": "2026-11-01T06:12:51Z",
+        "metaDataLastUpdated": "2026-12-01T00:17:39.940Z"
       },
       "description": "Regression Testing Framework for the T-MSIS Project",
       "feedbackMechanisms": [

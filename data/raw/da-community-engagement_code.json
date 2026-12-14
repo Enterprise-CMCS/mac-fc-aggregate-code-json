@@ -24,7 +24,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 9245,
+  "laborHours": 9286,
   "reuseFrequency": {
     "forks": 0,
     "clones": 1
@@ -46,8 +46,8 @@
   "partners": [],
   "date": {
     "created": "2026-04-16T12:33:09Z",
-    "lastModified": "2026-10-30T14:03:57Z",
-    "metadataLastUpdated": "2026-11-01T00:21:09.523Z"
+    "lastModified": "2026-11-06T14:12:30Z",
+    "metadataLastUpdated": "2026-12-01T00:25:16.567Z"
   },
   "tags": [
     "community engagement"

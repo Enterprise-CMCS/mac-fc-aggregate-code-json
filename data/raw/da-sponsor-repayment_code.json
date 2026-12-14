@@ -1,6 +1,8 @@
 {
   "name": "da-sponsor-repayment",
+  "version": "",
   "description": "This repository houses the code which is used to analyze the population for Sponsor Repayment project. The primary goal is to find the claims for the population.",
+  "longDescription": "",
   "status": "Production",
   "permissions": {
     "licenses": [
@@ -15,14 +17,23 @@
   },
   "organization": "Centers for Medicare & Medicaid Services",
   "repositoryURL": "https://github.com/Enterprise-CMCS/da-sponsor-repayment",
+  "repositoryHost": "github",
   "repositoryVisibility": "private",
+  "homepageURL": "",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 10,
+  "laborHours": 8376,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
   },
+  "platforms": [],
+  "categories": [],
+  "softwareType": "",
   "languages": [
+    "Jupyter Notebook",
     "Python"
   ],
   "maintenance": "contract",
@@ -30,16 +41,21 @@
     "47QTCA23D007S: 75FCMC25FJ132"
   ],
   "SBOM": "https://github.com/Enterprise-CMCS/da-sponsor-repayment/network/dependencies",
+  "relatedCode": [],
+  "reusedCode": [],
+  "partners": [],
   "date": {
-    "created": "2026-08-26T00:00:00-04:00"
+    "created": "2026-08-05T19:59:16Z",
+    "lastModified": "2026-11-10T21:57:40Z",
+    "metadataLastUpdated": "2026-12-11T19:41:41.362Z"
   },
   "tags": [
     "da-sponsor-repayment",
     "FFS claims",
     "FTX claims",
-    "MCO claims", 
-    "sponsor", 
-    "repayment", 
+    "MCO claims",
+    "sponsor",
+    "repayment",
     "immigration"
   ],
   "contact": {
@@ -47,5 +63,15 @@
     "name": "Nicole Morelock"
   },
   "feedbackMechanism": "https://github.com/Enterprise-CMCS/da-sponsor-repayment/issues",
-  "AIUseCaseID": "0"
+  "AIUseCaseID": "0",
+  "localisation": false,
+  "repositoryType": "",
+  "userInput": false,
+  "fismaLevel": "",
+  "group": "",
+  "projects": [],
+  "systems": [],
+  "subsetInHealthcare": [],
+  "userType": [],
+  "maturityModelTier": 0
 }

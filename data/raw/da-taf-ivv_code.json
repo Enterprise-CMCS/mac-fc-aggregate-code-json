@@ -1,5 +1,6 @@
 {
   "name": "da-taf-ivv",
+  "version": "",
   "description": "",
   "longDescription": "This repo contains code to generate subsets of TAF and then compare those subsets to the production component. This serves as an independent check on implementation correctness for changes in TAF business logic.",
   "status": "Development",
@@ -15,13 +16,17 @@
   },
   "organization": "Centers for Medicare & Medicaid Services",
   "repositoryURL": "https://github.com/Enterprise-CMCS/da-taf-ivv",
-  "projectURL": "",
   "repositoryHost": "github.com/Enterprise-CMCS",
   "repositoryVisibility": "private",
+  "homepageURL": "",
+  "downloadURL": "",
+  "disclaimerURL": "",
+  "disclaimerText": "",
   "vcs": "git",
   "laborHours": 10450,
   "reuseFrequency": {
-    "forks": 0
+    "forks": 0,
+    "clones": 0
   },
   "platforms": [
     "other"
@@ -35,10 +40,17 @@
     "Jupyter Notebook"
   ],
   "maintenance": "contract",
-  "contractNumber": "75FCMC19D0091/75FCMC21F0001",
+  "contractNumber": [
+    "75FCMC19D0091/75FCMC21F0001"
+  ],
+  "SBOM": "https://github.com/Enterprise-CMCS/da-taf-ivv/network/dependencies",
+  "relatedCode": [],
+  "reusedCode": [],
+  "partners": [],
   "date": {
     "created": "2024-03-21T12:46:12Z",
-    "lastModified": "2026-10-30T14:05:15Z",
+    "lastModified": "2026-11-03T15:37:35Z",
+    "metadataLastUpdated": "2026-12-01T00:04:07.864Z",
     "metaDataLastUpdated": "2026-11-01T00:03:36.470Z"
   },
   "tags": [
@@ -50,9 +62,8 @@
     "email": "rbhasker@index-analytics.com",
     "name": "Ganapathi Raman Bhasker"
   },
-  "feedbackMechanisms": [
-    "https://github.com/Enterprise-CMCS/da-taf-ivv/issues"
-  ],
+  "feedbackMechanism": "https://github.com/Enterprise-CMCS/da-taf-ivv/issues",
+  "AIUseCaseID": "0",
   "localisation": false,
   "repositoryType": "data",
   "userInput": false,
@@ -64,7 +75,6 @@
   "systems": [
     "DataConnect"
   ],
-  "upstream": "",
   "subsetInHealthcare": [
     "Medicaid"
   ],
