@@ -24,7 +24,7 @@
   "disclaimerURL": "",
   "disclaimerText": "",
   "vcs": "git",
-  "laborHours": 1067,
+  "laborHours": 1145,
   "reuseFrequency": {
     "forks": 0,
     "clones": 0
@@ -44,7 +44,7 @@
   "date": {
     "created": "2026-10-26T19:40:20Z",
     "lastModified": "2026-11-10T14:27:07Z",
-    "metadataLastUpdated": "2026-11-10T14:29:55.331Z"
+    "metadataLastUpdated": "2026-12-01T00:03:56.717Z"
   },
   "tags": [
     "Medicaid",

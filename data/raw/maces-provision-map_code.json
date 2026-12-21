@@ -1,0 +1,94 @@
+{
+    "name": "maces-provision-map",
+    "description": "Web application displaying a timeline and table of Medicaid and CHIP regulatory and statutory policy implementation dates.",
+    "longDescription": "The Policy Implementation Roadmap (Roadmap of Select Medicaid and CHIP Policy Implementation Dates) is a static web application that maps key provisions with policy or technology requirements across selected Medicaid and CHIP final rules and statutes. Built for state Medicaid and CHIP agencies, Medicaid Enterprise Systems (MES) technical leaders, vendors, and health policy researchers, it provides an overview landing page, a multi-year high-level milestone timeline, a detailed chronological timeline, and a searchable, filterable provision table with shareable URLs, print/PDF exports, and downloadable CSV data.",
+    "status": "Production",
+    "permissions": {
+        "licenses": [
+            {
+                "name": "CC0-1.0",
+                "URL": "https://github.com/Enterprise-CMCS/maces-provision-map/blob/main/LICENSE.md"
+            }
+        ],
+        "usageType": [
+            "openSource"
+        ],
+        "exemptionText": ""
+    },
+    "organization": "Centers for Medicare & Medicaid Services",
+    "repositoryURL": "https://github.com/Enterprise-CMCS/maces-provision-map",
+    "repositoryHost": "github.com/Enterprise-CMCS",
+    "repositoryVisibility": "private",
+    "vcs": "git",
+    "laborHours": 8458,
+    "reuseFrequency": {
+        "forks": 1,
+        "clones": 0
+    },
+    "platforms": [
+        "web"
+    ],
+    "categories": [
+        "knowledge-management",
+        "data-visualization"
+    ],
+    "softwareType": "standalone/web",
+    "languages": [
+        "TypeScript",
+        "Vue",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+    ],
+    "maintenance": "contract",
+    "contractNumber": [
+        "47QTCA21D006V:75FCMC24F0170"
+    ],
+    "SBOM": "https://github.com/Enterprise-CMCS/maces-provision-map/network/dependencies",
+    "reusedCode": [
+        {
+            "name": "CMS Design System",
+            "URL": "https://github.com/CMSgov/design-system"
+        }
+    ],
+    "date": {
+        "created": "2026-03-09T13:39:58Z",
+        "lastModified": "2026-12-14T16:50:42Z",
+        "metadataLastUpdated": "2026-12-14T18:50:37Z"
+    },
+    "tags": [
+        "medicaid",
+        "chip",
+        "policy",
+        "regulations",
+        "statute",
+        "timeline",
+        "roadmap"
+    ],
+    "contact": {
+        "email": "eregulations-dev@a1msolutions.com",
+        "name": "Michael Grisafe"
+    },
+    "feedbackMechanism": "mailto:eregulations-dev@a1msolutions.com",
+    "AIUseCaseID": "0",
+    "localisation": false,
+    "repositoryType": "application",
+    "userInput": true,
+    "fismaLevel": "low",
+    "group": "CMS CMCS DSG DIS",
+    "projects": [
+        "MACPRO"
+    ],
+    "systems": [
+        "MACPRO"
+    ],
+    "subsetInHealthcare": [
+        "medicaid",
+        "policy"
+    ],
+    "userType": [
+        "government"
+    ],
+    "maturityModelTier": 3
+}

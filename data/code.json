@@ -4150,6 +4150,85 @@
       ],
       "date": {
         "created": "2026-08-18T13:00:42Z",
+        "lastModified": "2026-09-30T13:05:10Z",
+        "metadataLastUpdated": "2026-10-01T00:35:00.360Z"
+      },
+      "description": "This repository contains AI enablement tooling, configurations, and resources for the MAC-DC DataConnect platform.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/issues",
+      "group": "",
+      "homepageURL": "",
+      "laborHours": 9515,
+      "languages": [
+        "Python",
+        "Shell",
+        "Makefile"
+      ],
+      "localisation": false,
+      "longDescription": "",
+      "maintenance": "contract",
+      "maturityModelTier": 1,
+      "name": "macdc-ai-enablement",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/blob/main/LICENSE",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "other"
+      ],
+      "projects": [
+        "DataConnect"
+      ],
+      "relatedCode": [],
+      "repositoryURL": "https://github.com/Enterprise-CMCS/macdc-ai-enablement",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "subsetInHealthcare": [
+        "Medicaid"
+      ],
+      "systems": [],
+      "tags": [
+        "AWS",
+        "DataConnect",
+        "MAC_DC"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": "0.0.0"
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/network/dependencies",
+      "categories": [
+        "security-compliance",
+        "data-analytics"
+      ],
+      "contact": {
+        "email": "dataconnect@cmsdataconnect.us",
+        "name": "Zach Holden"
+      },
+      "contractNumber": [
+        "75FCMC21F0108"
+      ],
+      "date": {
+        "created": "2026-08-18T13:00:42Z",
         "lastModified": "2026-11-17T19:43:50Z",
         "metadataLastUpdated": "2026-12-01T00:26:09.107Z"
       },
@@ -4202,85 +4281,6 @@
       "reusedCode": [],
       "softwareType": "",
       "status": "",
-      "subsetInHealthcare": [
-        "Medicaid"
-      ],
-      "systems": [],
-      "tags": [
-        "AWS",
-        "DataConnect",
-        "MAC_DC"
-      ],
-      "userInput": false,
-      "userType": [
-        "Government"
-      ],
-      "vcs": "git",
-      "version": "0.0.0"
-    },
-    {
-      "AIUseCaseID": "0",
-      "SBOM": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/network/dependencies",
-      "categories": [
-        "security-compliance",
-        "data-analytics"
-      ],
-      "contact": {
-        "email": "dataconnect@cmsdataconnect.us",
-        "name": "Zach Holden"
-      },
-      "contractNumber": [
-        "75FCMC21F0108"
-      ],
-      "date": {
-        "created": "2026-08-18T13:00:42Z",
-        "lastModified": "2026-09-30T13:05:10Z",
-        "metadataLastUpdated": "2026-10-01T00:35:00.360Z"
-      },
-      "description": "This repository contains AI enablement tooling, configurations, and resources for the MAC-DC DataConnect platform.",
-      "disclaimerText": "",
-      "disclaimerURL": "",
-      "downloadURL": "",
-      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/issues",
-      "group": "",
-      "homepageURL": "",
-      "laborHours": 9515,
-      "languages": [
-        "Python",
-        "Shell",
-        "Makefile"
-      ],
-      "localisation": false,
-      "longDescription": "",
-      "maintenance": "contract",
-      "maturityModelTier": 1,
-      "name": "macdc-ai-enablement",
-      "organization": "Centers for Medicare \u0026 Medicaid Services",
-      "partners": [],
-      "permissions": {
-        "exemptionText": "",
-        "licenses": [
-          {
-            "URL": "https://github.com/Enterprise-CMCS/macdc-ai-enablement/blob/main/LICENSE",
-            "name": "CC0-1.0"
-          }
-        ],
-        "usageType": "governmentWideReuse"
-      },
-      "platforms": [
-        "other"
-      ],
-      "projects": [
-        "DataConnect"
-      ],
-      "relatedCode": [],
-      "repositoryURL": "https://github.com/Enterprise-CMCS/macdc-ai-enablement",
-      "repositoryVisibility": "private",
-      "reuseFrequency": {
-        "clones": 0,
-        "forks": 0
-      },
-      "reusedCode": [],
       "subsetInHealthcare": [
         "Medicaid"
       ],
@@ -4397,8 +4397,8 @@
       ],
       "date": {
         "created": "2026-02-06T16:53:45Z",
-        "lastModified": "2026-09-30T16:06:56Z",
-        "metadataLastUpdated": "2026-10-01T00:13:44.934Z"
+        "lastModified": "2026-11-02T20:31:10Z",
+        "metadataLastUpdated": "2026-12-01T00:09:43.600Z"
       },
       "description": "This repository functions as the centralized infrastructure-as-code framework and reference implementation for Databricks Asset Bundles. It includes standardized job and pipeline definitions, naming and tagging conventions, GitOps-driven deployment examples via GitHub Actions, and team guidance for onboarding new bundles.",
       "disclaimerText": "",
@@ -4408,7 +4408,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 2826,
+      "laborHours": 2825,
       "languages": [
         "Jupyter Notebook",
         "Python"
@@ -4486,8 +4486,8 @@
       ],
       "date": {
         "created": "2026-02-06T16:53:45Z",
-        "lastModified": "2026-11-02T20:31:10Z",
-        "metadataLastUpdated": "2026-12-01T00:09:43.600Z"
+        "lastModified": "2026-09-30T16:06:56Z",
+        "metadataLastUpdated": "2026-10-01T00:13:44.934Z"
       },
       "description": "This repository functions as the centralized infrastructure-as-code framework and reference implementation for Databricks Asset Bundles. It includes standardized job and pipeline definitions, naming and tagging conventions, GitOps-driven deployment examples via GitHub Actions, and team guidance for onboarding new bundles.",
       "disclaimerText": "",
@@ -4497,7 +4497,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 2825,
+      "laborHours": 2826,
       "languages": [
         "Jupyter Notebook",
         "Python"
@@ -5174,8 +5174,8 @@
       ],
       "date": {
         "created": "2023-02-15T21:50:19Z",
-        "lastModified": "2026-09-28T13:23:49Z",
-        "metadataLastUpdated": "2026-10-01T01:03:05.089Z"
+        "lastModified": "2026-11-09T19:44:28Z",
+        "metadataLastUpdated": "2026-12-01T00:46:34.195Z"
       },
       "description": "This repository maintains AWS Lambda function implementations for the DataConnect architecture, serving as both source control and deployment staging area for Lambda deployment packages.",
       "disclaimerText": "",
@@ -5185,7 +5185,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 7681,
+      "laborHours": 7805,
       "languages": [
         "Python",
         "Makefile",
@@ -5260,8 +5260,8 @@
       ],
       "date": {
         "created": "2023-02-15T21:50:19Z",
-        "lastModified": "2026-11-09T19:44:28Z",
-        "metadataLastUpdated": "2026-12-01T00:46:34.195Z"
+        "lastModified": "2026-09-28T13:23:49Z",
+        "metadataLastUpdated": "2026-10-01T01:03:05.089Z"
       },
       "description": "This repository maintains AWS Lambda function implementations for the DataConnect architecture, serving as both source control and deployment staging area for Lambda deployment packages.",
       "disclaimerText": "",
@@ -5271,7 +5271,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 7805,
+      "laborHours": 7681,
       "languages": [
         "Python",
         "Makefile",
@@ -5757,6 +5757,194 @@
       ],
       "vcs": "git",
       "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/maces-provision-map/network/dependencies",
+      "categories": [
+        "knowledge-management",
+        "data-visualization"
+      ],
+      "contact": {
+        "email": "eregulations-dev@a1msolutions.com",
+        "name": "Michael Grisafe"
+      },
+      "contractNumber": [
+        "47QTCA21D006V:75FCMC24F0170"
+      ],
+      "date": {
+        "created": "2026-03-09T13:39:58Z",
+        "lastModified": "2026-12-14T16:50:42Z",
+        "metadataLastUpdated": "2026-12-14T18:50:37Z"
+      },
+      "description": "Web application displaying a timeline and table of Medicaid and CHIP regulatory and statutory policy implementation dates.",
+      "feedbackMechanism": "mailto:eregulations-dev@a1msolutions.com",
+      "fismaLevel": "low",
+      "group": "CMS CMCS DSG DIS",
+      "laborHours": 8458,
+      "languages": [
+        "TypeScript",
+        "Vue",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "localisation": false,
+      "longDescription": "The Policy Implementation Roadmap (Roadmap of Select Medicaid and CHIP Policy Implementation Dates) is a static web application that maps key provisions with policy or technology requirements across selected Medicaid and CHIP final rules and statutes. Built for state Medicaid and CHIP agencies, Medicaid Enterprise Systems (MES) technical leaders, vendors, and health policy researchers, it provides an overview landing page, a multi-year high-level milestone timeline, a detailed chronological timeline, and a searchable, filterable provision table with shareable URLs, print/PDF exports, and downloadable CSV data.",
+      "maintenance": "contract",
+      "maturityModelTier": 3,
+      "name": "maces-provision-map",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/maces-provision-map/blob/main/LICENSE.md",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": [
+          "openSource"
+        ]
+      },
+      "platforms": [
+        "web"
+      ],
+      "projects": [
+        "MACPRO"
+      ],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/maces-provision-map",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 1
+      },
+      "reusedCode": [
+        {
+          "URL": "https://github.com/CMSgov/design-system",
+          "name": "CMS Design System"
+        }
+      ],
+      "softwareType": "standalone/web",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "medicaid",
+        "policy"
+      ],
+      "systems": [
+        "MACPRO"
+      ],
+      "tags": [
+        "medicaid",
+        "chip",
+        "policy",
+        "regulations",
+        "statute",
+        "timeline",
+        "roadmap"
+      ],
+      "userInput": true,
+      "userType": [
+        "government"
+      ],
+      "vcs": "git"
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/maces-provision-map/network/dependencies",
+      "categories": [
+        "knowledge-management",
+        "data-visualization"
+      ],
+      "contact": {
+        "email": "eregulations-dev@a1msolutions.com",
+        "name": "Michael Grisafe"
+      },
+      "contractNumber": [
+        "47QTCA21D006V:75FCMC24F0170"
+      ],
+      "date": {
+        "created": "2026-03-09T13:39:58Z",
+        "lastModified": "2026-12-14T16:50:42Z",
+        "metadataLastUpdated": "2026-12-14T18:50:37Z"
+      },
+      "description": "Web application displaying a timeline and table of Medicaid and CHIP regulatory and statutory policy implementation dates.",
+      "feedbackMechanism": "mailto:eregulations-dev@a1msolutions.com",
+      "fismaLevel": "low",
+      "group": "CMS CMCS DSG DIS",
+      "laborHours": 8458,
+      "languages": [
+        "TypeScript",
+        "Vue",
+        "CSS",
+        "HTML",
+        "JavaScript",
+        "Python"
+      ],
+      "localisation": false,
+      "longDescription": "The Policy Implementation Roadmap (Roadmap of Select Medicaid and CHIP Policy Implementation Dates) is a static web application that maps key provisions with policy or technology requirements across selected Medicaid and CHIP final rules and statutes. Built for state Medicaid and CHIP agencies, Medicaid Enterprise Systems (MES) technical leaders, vendors, and health policy researchers, it provides an overview landing page, a multi-year high-level milestone timeline, a detailed chronological timeline, and a searchable, filterable provision table with shareable URLs, print/PDF exports, and downloadable CSV data.",
+      "maintenance": "contract",
+      "maturityModelTier": 3,
+      "name": "maces-provision-map",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://github.com/Enterprise-CMCS/maces-provision-map/blob/main/LICENSE.md",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": [
+          "openSource"
+        ]
+      },
+      "platforms": [
+        "web"
+      ],
+      "projects": [
+        "MACPRO"
+      ],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/maces-provision-map",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 1
+      },
+      "reusedCode": [
+        {
+          "URL": "https://github.com/CMSgov/design-system",
+          "name": "CMS Design System"
+        }
+      ],
+      "softwareType": "standalone/web",
+      "status": "Production",
+      "subsetInHealthcare": [
+        "medicaid",
+        "policy"
+      ],
+      "systems": [
+        "MACPRO"
+      ],
+      "tags": [
+        "medicaid",
+        "chip",
+        "policy",
+        "regulations",
+        "statute",
+        "timeline",
+        "roadmap"
+      ],
+      "userInput": true,
+      "userType": [
+        "government"
+      ],
+      "vcs": "git"
     },
     {
       "categories": [
@@ -6682,8 +6870,8 @@
       ],
       "date": {
         "created": "2024-07-08T17:29:25Z",
-        "lastModified": "2026-10-26T17:13:10Z",
-        "metadataLastUpdated": "2026-11-01T00:32:06.368Z"
+        "lastModified": "2026-11-03T17:10:36Z",
+        "metadataLastUpdated": "2026-12-01T00:38:58.810Z"
       },
       "description": "CMS-21 Children's Health Insurance Program (CHIP) forms capture state reported expenditures for services provided under the state CHIP program.",
       "disclaimerText": "",
@@ -6693,7 +6881,7 @@
       "fismaLevel": "Moderate",
       "group": "DHHS / CMS / OA / CMCS / DSG / DBES",
       "homepageURL": "",
-      "laborHours": 22066,
+      "laborHours": 22069,
       "languages": [
         "Gherkin",
         "Java",
@@ -8250,8 +8438,8 @@
       ],
       "date": {
         "created": "2023-08-28T20:47:20Z",
-        "lastModified": "2026-10-26T16:52:42Z",
-        "metadataLastUpdated": "2026-11-01T00:23:39.729Z"
+        "lastModified": "2026-11-05T17:37:19Z",
+        "metadataLastUpdated": "2026-12-01T00:27:45.102Z"
       },
       "description": "Support for Expenditure modules for MACFin which maintains budget and expenses for States and Federal Govt. for Medicaid and CHIP.",
       "disclaimerText": "",
@@ -8261,7 +8449,7 @@
       "fismaLevel": "Moderate",
       "group": "DHHS / CMS / OA / CMCS / DSG / DBES",
       "homepageURL": "",
-      "laborHours": 11746,
+      "laborHours": 11923,
       "languages": [
         "Java",
         "Gherkin",
@@ -8789,7 +8977,7 @@
       "date": {
         "created": "2026-10-26T19:40:20Z",
         "lastModified": "2026-11-10T14:27:07Z",
-        "metadataLastUpdated": "2026-11-10T14:29:55.331Z"
+        "metadataLastUpdated": "2026-12-01T00:03:56.717Z"
       },
       "description": "This repository houses code for the Baseline Monitoring Deck, which generates the Baseline Monitoring Deck in the DataConnect environment.",
       "disclaimerText": "",
@@ -8799,7 +8987,7 @@
       "fismaLevel": "",
       "group": "",
       "homepageURL": "",
-      "laborHours": 1067,
+      "laborHours": 1145,
       "languages": [],
       "localisation": false,
       "longDescription": "",
@@ -8843,6 +9031,87 @@
       ],
       "userInput": false,
       "userType": [],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/maclc-carts/network/dependencies",
+      "categories": [
+        "data-analytics"
+      ],
+      "contact": {
+        "email": "amims@mathematica-mpr.com",
+        "name": "Amanda Mims"
+      },
+      "contractNumber": [
+        "75FCMC19D0091:75FCMC23F0001"
+      ],
+      "date": {
+        "created": "2026-12-14T19:54:07Z",
+        "lastModified": "2026-12-14T19:54:09Z",
+        "metadataLastUpdated": "2026-12-14T21:08:35.000Z"
+      },
+      "description": "",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/maclc-carts/issues",
+      "fismaLevel": "Moderate",
+      "group": "CMCS/CAHPG",
+      "homepageURL": "",
+      "laborHours": 1121,
+      "languages": [],
+      "localisation": false,
+      "longDescription": "This repository contains the code to produce the CARTS reporting output",
+      "maintenance": "contract",
+      "maturityModelTier": 0,
+      "name": "maclc-carts",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "N/A",
+            "name": "None"
+          }
+        ],
+        "usageType": "governmentWideReuse"
+      },
+      "platforms": [
+        "other"
+      ],
+      "projects": [
+        "N/A"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "data",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/maclc-carts",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/other",
+      "status": "Development",
+      "subsetInHealthcare": [
+        "Medicaid"
+      ],
+      "systems": [
+        "DataConnect"
+      ],
+      "tags": [
+        "Medicaid",
+        "Medicaid Data",
+        "CARTS"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
       "vcs": "git",
       "version": ""
     },
@@ -9869,8 +10138,8 @@
       ],
       "date": {
         "created": "2024-07-24T19:17:50Z",
-        "lastModified": "2026-10-29T19:17:51Z",
-        "metadataLastUpdated": "2026-11-01T00:11:32.801Z"
+        "lastModified": "2026-11-10T14:29:59Z",
+        "metadataLastUpdated": "2026-12-01T00:12:42.242Z"
       },
       "description": "Code to support automated generated of the Medicaid and CHIP Eligibility Operations and Enrollment Snapshot for MACLC Task 5.7",
       "disclaimerText": "",
@@ -9880,7 +10149,7 @@
       "fismaLevel": "Moderate",
       "group": "CMCS",
       "homepageURL": "",
-      "laborHours": 4916,
+      "laborHours": 5174,
       "languages": [
         "Python"
       ],
@@ -10773,7 +11042,7 @@
       "date": {
         "created": "2026-10-06T15:25:09Z",
         "lastModified": "2026-11-04T16:49:56Z",
-        "metadataLastUpdated": "2026-12-01T00:42:03.728Z"
+        "metadataLastUpdated": "2026-12-17T14:48:56.817Z"
       },
       "description": "Automation scripts and utilities to support state engagement workstreams under MACLC",
       "disclaimerText": "",
@@ -10783,7 +11052,7 @@
       "fismaLevel": "",
       "group": "",
       "homepageURL": "",
-      "laborHours": 943,
+      "laborHours": 1114,
       "languages": [],
       "localisation": false,
       "longDescription": "",
@@ -10913,31 +11182,43 @@
       "version": ""
     },
     {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/macpro-data-migrations/network/dependencies",
       "categories": [
         "data-management",
         "data-analytics",
         "it-development"
       ],
+      "contact": {
+        "email": "",
+        "name": ""
+      },
+      "contractNumber": [],
       "date": {
-        "created": "2026-05-04T10:25:27-04:00",
-        "lastModified": "2026-09-04T11:05:21-05:00",
-        "metaDataLastUpdated": "2026-09-04T17:46:30Z"
+        "created": "2026-05-04T14:25:26Z",
+        "lastModified": "2026-11-10T21:52:01Z",
+        "metadataLastUpdated": "2026-12-01T00:13:26.792Z"
       },
       "description": "An internal data migration project, aim to host ETL code associated with migrating MACPRO systems into MAC Suite OneMAC SMART application.",
-      "feedbackMechanisms": [
-        "https://github.com/Enterprise-CMCS/macpro-data-migrations/issues"
-      ],
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macpro-data-migrations/issues",
+      "fismaLevel": "",
       "group": "Enterprise CMCS",
+      "homepageURL": "",
+      "laborHours": 23033,
       "languages": [
         "Python",
-        "YAML",
-        "JSON",
-        "Markdown"
+        "Jupyter Notebook"
       ],
       "localisation": false,
       "longDescription": "macpro-data-migrations hosts deterministic Python ETL and migration support assets for moving legacy MACPRO data into the MAC Suite OneMAC SMART Salesforce application. The active smart-data-migration project transforms SEA Tool CSV exports and OneMAC JSON exports into SMART load files, performs reference lookups, validates mapping contracts, and produces run-scoped audit artifacts for QA, UAT, and operational migration work.",
+      "maintenance": "",
+      "maturityModelTier": 0,
       "name": "macpro-data-migrations",
       "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
       "permissions": {
         "exemptionText": "",
         "licenses": [
@@ -10953,15 +11234,21 @@
         "macOS",
         "windows"
       ],
-      "projectURL": "https://github.com/Enterprise-CMCS/macpro-data-migrations",
       "projects": [
         "MAC Suite",
         "OneMAC",
         "SMART"
       ],
+      "relatedCode": [],
       "repositoryHost": "github.com/Enterprise-CMCS",
       "repositoryType": "application",
       "repositoryURL": "https://github.com/Enterprise-CMCS/macpro-data-migrations",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
       "softwareType": "standalone/backend",
       "status": "Development",
       "subsetInHealthcare": [
@@ -10985,12 +11272,12 @@
         "data-migration",
         "spa"
       ],
-      "upstream": "https://github.com/Enterprise-CMCS/macpro-data-migrations/network/dependencies",
       "userInput": true,
       "userType": [
         "Government"
       ],
-      "vcs": "git"
+      "vcs": "git",
+      "version": ""
     },
     {
       "AIUseCaseID": "0",
@@ -11040,6 +11327,98 @@
         "macsuite"
       ],
       "vcs": "git"
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/macpro-macsuite-save-file-transfer/network/dependencies",
+      "categories": [
+        "data-management",
+        "it-development"
+      ],
+      "contact": {
+        "email": "mukesh.panchal2@cms.hhs.gov",
+        "name": "Mukesh Panchal"
+      },
+      "contractNumber": [],
+      "date": {
+        "created": "2025-11-24T20:12:00Z",
+        "lastModified": "2026-06-29T20:37:20Z",
+        "metadataLastUpdated": "2026-12-14T20:49:18Z"
+      },
+      "description": "Backend file-transfer utilities for securely delivering MACPro SAVE files from Databricks to state-specific Box folders.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macpro-macsuite-save-file-transfer/issues",
+      "fismaLevel": "",
+      "group": "Enterprise CMCS",
+      "homepageURL": "",
+      "laborHours": 2591,
+      "languages": [
+        "Python"
+      ],
+      "localisation": false,
+      "longDescription": "Python utilities and Databricks notebooks authenticate to Box using JWT, select state-specific files, upload them to configured folders, verify SHA-1 checksums, archive processed files, and retain audit records in Delta tables. Backend jobs also manage Box shared-link properties across deployment environments.",
+      "maintenance": "",
+      "maturityModelTier": 0,
+      "name": "macpro-macsuite-save-file-transfer",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": "openSource"
+      },
+      "platforms": [
+        "linux",
+        "macOS",
+        "windows"
+      ],
+      "projects": [
+        "MAC Suite"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/macpro-macsuite-save-file-transfer",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/backend",
+      "status": "Development",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [
+        "MACPRO",
+        "Databricks",
+        "Box"
+      ],
+      "tags": [
+        "cms",
+        "medicaid",
+        "macsuite",
+        "smart",
+        "file-transfer",
+        "save",
+        "databricks",
+        "box"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
     },
     {
       "categories": [
@@ -11205,6 +11584,99 @@
       "vcs": "git"
     },
     {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/macpro-onemac-smart-papi/network/dependencies",
+      "categories": [
+        "data-management",
+        "it-development"
+      ],
+      "contact": {
+        "email": "mukesh.panchal2@cms.hhs.gov",
+        "name": "Mukesh Panchal"
+      },
+      "contractNumber": [],
+      "date": {
+        "created": "2026-10-08T19:57:28Z",
+        "lastModified": "2026-10-08T19:57:30Z",
+        "metadataLastUpdated": "2026-12-14T20:49:19Z"
+      },
+      "description": "MuleSoft process API repository for integration between OneMAC and SMART Salesforce.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macpro-onemac-smart-papi/issues",
+      "fismaLevel": "",
+      "group": "Enterprise CMCS",
+      "homepageURL": "",
+      "laborHours": 162,
+      "languages": [
+        "Markdown"
+      ],
+      "localisation": false,
+      "longDescription": "Repository designated for MuleSoft process API integration assets connecting OneMAC and the SMART Salesforce application in MAC Suite. The main branch currently contains repository documentation; the intended role is to coordinate integration with downstream MACPRO systems.",
+      "maintenance": "",
+      "maturityModelTier": 0,
+      "name": "macpro-onemac-smart-papi",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": "openSource"
+      },
+      "platforms": [
+        "linux",
+        "macOS",
+        "windows"
+      ],
+      "projects": [
+        "MAC Suite",
+        "OneMAC",
+        "SMART"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/macpro-onemac-smart-papi",
+      "repositoryVisibility": "internal",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/backend",
+      "status": "Development",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [
+        "OneMAC",
+        "SMART Salesforce",
+        "MACPRO"
+      ],
+      "tags": [
+        "cms",
+        "medicaid",
+        "macsuite",
+        "smart",
+        "mulesoft",
+        "integration",
+        "process-api"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
       "categories": [
         "compliance-management",
         "healthcare",
@@ -11363,251 +11835,282 @@
     },
     {
       "AIUseCaseID": "0",
-      "SBOM": "None",
+      "SBOM": "https://github.com/Enterprise-CMCS/macpro-smart-sf-sapi/network/dependencies",
       "categories": [
-        "knowledge-management"
+        "data-management",
+        "it-development"
       ],
       "contact": {
-        "email": "cchan@pistevodecision.com",
-        "name": "Cupid Chan"
+        "email": "mukesh.panchal2@cms.hhs.gov",
+        "name": "Mukesh Panchal"
       },
-      "contractNumber": [
-        "75FCMC25FJ103"
-      ],
+      "contractNumber": [],
       "date": {
-        "created": "2026-05-18T15:20:57Z",
-        "lastModified": "2026-09-30T20:09:26Z",
-        "metadataLastUpdated": "2026-10-01T00:02:34.356Z"
+        "created": "2026-10-08T19:58:34Z",
+        "lastModified": "2026-10-12T15:51:13Z",
+        "metadataLastUpdated": "2026-12-14T20:49:19Z"
       },
-      "description": "SPAssistant allows users to analyze Medicaid State Plan by providing responses with citation to where exactly the answer is coming from. Users can also see the knowledge graph of different layers of abstraction for explainable result.",
+      "description": "MuleSoft system API integration repository for SMART Salesforce and MAC Suite services.",
       "disclaimerText": "",
       "disclaimerURL": "",
       "downloadURL": "",
-      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macpro-spassistant/issues",
-      "fismaLevel": "low",
-      "group": "CMCS",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macpro-smart-sf-sapi/issues",
+      "fismaLevel": "",
+      "group": "Enterprise CMCS",
       "homepageURL": "",
-      "laborHours": 9686,
+      "laborHours": 2102,
       "languages": [
-        "Python",
+        "HCL"
+      ],
+      "localisation": false,
+      "longDescription": "Repository for the SMART Salesforce system API integration layer within MAC Suite, supporting connectivity between Salesforce and OneMAC or downstream MACPRO services. The main branch currently contains repository documentation and infrastructure configuration for integration delivery.",
+      "maintenance": "",
+      "maturityModelTier": 0,
+      "name": "macpro-smart-sf-sapi",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": "openSource"
+      },
+      "platforms": [
+        "linux",
+        "macOS",
+        "windows"
+      ],
+      "projects": [
+        "MAC Suite",
+        "OneMAC",
+        "SMART"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/macpro-smart-sf-sapi",
+      "repositoryVisibility": "internal",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/backend",
+      "status": "Development",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [
+        "SMART Salesforce",
+        "OneMAC",
+        "MACPRO"
+      ],
+      "tags": [
+        "cms",
+        "medicaid",
+        "macsuite",
+        "smart",
+        "mulesoft",
+        "integration",
+        "system-api",
+        "salesforce"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/macsuite-arms-sapi/network/dependencies",
+      "categories": [
+        "it-development"
+      ],
+      "contact": {
+        "email": "reggie@truss.works",
+        "name": "Reggie Riser"
+      },
+      "contractNumber": [],
+      "date": {
+        "created": "2026-08-18T14:12:20Z",
+        "lastModified": "2026-08-18T14:12:21Z",
+        "metadataLastUpdated": "2026-12-14T20:49:19Z"
+      },
+      "description": "MuleSoft ARMS system API repository for integration with MAC Suite services.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macsuite-arms-sapi/issues",
+      "fismaLevel": "",
+      "group": "Enterprise CMCS",
+      "homepageURL": "",
+      "laborHours": 162,
+      "languages": [
         "Shell",
-        "Dockerfile"
+        "Mule XML DSL",
+        "Java",
+        "DataWeave"
       ],
       "localisation": false,
-      "longDescription": "",
-      "maintenance": "internal",
+      "longDescription": "Repository designated for the MuleSoft ARMS system API in MAC Suite. Its intended role is to support direct ARMS connectivity with other systems.",
+      "maintenance": "",
       "maturityModelTier": 0,
-      "name": "macpro-spassistant",
-      "organization": "CMS",
+      "name": "macsuite-arms-sapi",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
       "partners": [],
       "permissions": {
+        "exemptionText": "",
         "licenses": [
           {
-            "URL": "https://github.com/Enterprise-CMCS/macpro-spassistant",
+            "URL": "none",
             "name": "None"
           }
         ],
-        "usageType": [
-          "governmentWideReuse"
-        ]
+        "usageType": "governmentWideReuse"
       },
       "platforms": [
-        "web"
+        "linux",
+        "macOS",
+        "windows"
       ],
       "projects": [
-        "spassistant"
+        "MAC Suite"
       ],
       "relatedCode": [],
-      "repositoryHost": "github",
-      "repositoryType": "website",
-      "repositoryURL": "https://github.com/Enterprise-CMCS/macpro-spassistant",
-      "repositoryVisibility": "private",
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/macsuite-arms-sapi",
+      "repositoryVisibility": "internal",
       "reuseFrequency": {
         "clones": 0,
         "forks": 0
       },
       "reusedCode": [],
-      "softwareType": "standalone/web",
-      "status": "Beta",
+      "softwareType": "standalone/backend",
+      "status": "Development",
       "subsetInHealthcare": [
-        "policy"
+        "Operational",
+        "Medicaid"
       ],
-      "systems": [],
+      "systems": [
+        "ARMS",
+        "SDP"
+      ],
       "tags": [
-        "AI",
-        "Medicaid State Plan"
+        "cms",
+        "medicaid",
+        "macsuite",
+        "smart",
+        "mulesoft",
+        "integration",
+        "system-api",
+        "arms"
       ],
-      "userInput": true,
+      "userInput": false,
       "userType": [
-        "government"
+        "Government"
       ],
       "vcs": "git",
       "version": ""
     },
     {
       "AIUseCaseID": "0",
-      "SBOM": "None",
+      "SBOM": "https://github.com/Enterprise-CMCS/macsuite-sdp-arms-papi/network/dependencies",
       "categories": [
-        "knowledge-management"
+        "it-development"
       ],
       "contact": {
-        "email": "cchan@pistevodecision.com",
-        "name": "Cupid Chan"
+        "email": "reggie@truss.works",
+        "name": "Reggie Riser"
       },
-      "contractNumber": [
-        "75FCMC25FJ103"
-      ],
+      "contractNumber": [],
       "date": {
-        "created": "2026-05-29T17:55:43Z",
-        "lastModified": "2026-09-30T14:21:56Z",
-        "metadataLastUpdated": "2026-10-01T00:45:45.554Z"
+        "created": "2026-08-18T14:10:38Z",
+        "lastModified": "2026-11-10T10:57:07Z",
+        "metadataLastUpdated": "2026-12-14T20:49:20Z"
       },
-      "description": "SPAssistant allows users to analyze Medicaid State Plan by providing responses with citation to where exactly the answer is coming from. Users can also see the knowledge graph of different layers of abstraction for explainable result.",
+      "description": "MuleSoft process API integration assets for SDP, ARMS, and connected MAC Suite services.",
       "disclaimerText": "",
       "disclaimerURL": "",
       "downloadURL": "",
-      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macpro-spassistant-frontend/issues",
-      "fismaLevel": "low",
-      "group": "CMCS",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macsuite-sdp-arms-papi/issues",
+      "fismaLevel": "",
+      "group": "Enterprise CMCS",
       "homepageURL": "",
-      "laborHours": 13076,
+      "laborHours": 3399,
       "languages": [
-        "TypeScript",
-        "JavaScript",
-        "CSS",
-        "HTML",
-        "SCSS"
+        "Shell",
+        "Mule XML DSL",
+        "Java",
+        "DataWeave"
       ],
       "localisation": false,
-      "longDescription": "",
-      "maintenance": "internal",
+      "longDescription": "Repository for the MAC Suite SDP ARMS MuleSoft process API integration layer. The main branch includes documentation, environment-specific CloudHub delivery workflows, and runner infrastructure configuration.",
+      "maintenance": "",
       "maturityModelTier": 0,
-      "name": "macpro-spassistant-frontend",
-      "organization": "CMS",
+      "name": "macsuite-sdp-arms-papi",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
       "partners": [],
       "permissions": {
+        "exemptionText": "",
         "licenses": [
           {
-            "URL": "https://github.com/Enterprise-CMCS/macpro-spassistant-frontend",
+            "URL": "none",
             "name": "None"
           }
         ],
-        "usageType": [
-          "governmentWideReuse"
-        ]
+        "usageType": "governmentWideReuse"
       },
       "platforms": [
-        "web"
+        "linux",
+        "macOS",
+        "windows"
       ],
       "projects": [
-        "spassistant"
+        "MAC Suite"
       ],
       "relatedCode": [],
-      "repositoryHost": "github",
-      "repositoryType": "website",
-      "repositoryURL": "https://github.com/Enterprise-CMCS/macpro-spassistant-frontend",
-      "repositoryVisibility": "private",
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/macsuite-sdp-arms-papi",
+      "repositoryVisibility": "internal",
       "reuseFrequency": {
         "clones": 0,
         "forks": 0
       },
       "reusedCode": [],
-      "softwareType": "standalone/web",
-      "status": "Beta",
+      "softwareType": "standalone/backend",
+      "status": "Development",
       "subsetInHealthcare": [
-        "policy"
+        "Operational",
+        "Medicaid"
       ],
-      "systems": [],
+      "systems": [
+        "SDP",
+        "ARMS",
+        "MuleSoft CloudHub"
+      ],
       "tags": [
-        "AI",
-        "Medicaid State Plan"
+        "cms",
+        "medicaid",
+        "macsuite",
+        "smart",
+        "mulesoft",
+        "integration",
+        "process-api",
+        "arms",
+        "sdp"
       ],
-      "userInput": true,
+      "userInput": false,
       "userType": [
-        "government"
-      ],
-      "vcs": "git",
-      "version": ""
-    },
-    {
-      "AIUseCaseID": "0",
-      "SBOM": "None",
-      "categories": [
-        "knowledge-management"
-      ],
-      "contact": {
-        "email": "cchan@pistevodecision.com",
-        "name": "Cupid Chan"
-      },
-      "contractNumber": [
-        "75FCMC25FJ103"
-      ],
-      "date": {
-        "created": "2026-05-29T17:52:26Z",
-        "lastModified": "2026-09-22T20:07:31Z",
-        "metadataLastUpdated": "2026-10-01T00:58:59.676Z"
-      },
-      "description": "SPAssistant allows users to analyze Medicaid State Plan by providing responses with citation to where exactly the answer is coming from. Users can also see the knowledge graph of different layers of abstraction for explainable result.",
-      "disclaimerText": "",
-      "disclaimerURL": "",
-      "downloadURL": "",
-      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macpro-spassistant-terraform/issues",
-      "fismaLevel": "low",
-      "group": "CMCS",
-      "homepageURL": "",
-      "laborHours": 5041,
-      "languages": [
-        "HCL",
-        "Python",
-        "Shell"
-      ],
-      "localisation": false,
-      "longDescription": "",
-      "maintenance": "internal",
-      "maturityModelTier": 0,
-      "name": "macpro-spassistant-terraform",
-      "organization": "CMS",
-      "partners": [],
-      "permissions": {
-        "licenses": [
-          {
-            "URL": "https://github.com/Enterprise-CMCS/macpro-spassistant-terraform",
-            "name": "None"
-          }
-        ],
-        "usageType": [
-          "governmentWideReuse"
-        ]
-      },
-      "platforms": [
-        "web"
-      ],
-      "projects": [
-        "spassitant"
-      ],
-      "relatedCode": [],
-      "repositoryHost": "github",
-      "repositoryType": "website",
-      "repositoryURL": "https://github.com/Enterprise-CMCS/macpro-spassistant-terraform",
-      "repositoryVisibility": "private",
-      "reuseFrequency": {
-        "clones": 0,
-        "forks": 0
-      },
-      "reusedCode": [],
-      "softwareType": "standalone/web",
-      "status": "Beta",
-      "subsetInHealthcare": [
-        "policy"
-      ],
-      "systems": [],
-      "tags": [
-        "AI",
-        "Medicaid State Plan"
-      ],
-      "userInput": true,
-      "userType": [
-        "government"
+        "Government"
       ],
       "vcs": "git",
       "version": ""
@@ -11662,6 +12165,100 @@
         "sapi"
       ],
       "vcs": "git"
+    },
+    {
+      "AIUseCaseID": "0",
+      "SBOM": "https://github.com/Enterprise-CMCS/macsuite-smart-sf-sapi/network/dependencies",
+      "categories": [
+        "data-management",
+        "it-development"
+      ],
+      "contact": {
+        "email": "mukesh.panchal2@cms.hhs.gov",
+        "name": "Mukesh Panchal"
+      },
+      "contractNumber": [],
+      "date": {
+        "created": "2026-06-23T17:34:16Z",
+        "lastModified": "2026-08-06T03:05:27Z",
+        "metadataLastUpdated": "2026-12-14T20:49:20Z"
+      },
+      "description": "MuleSoft system API integration assets exposing SMART Salesforce operations to MAC Suite process APIs.",
+      "disclaimerText": "",
+      "disclaimerURL": "",
+      "downloadURL": "",
+      "feedbackMechanism": "https://github.com/Enterprise-CMCS/macsuite-smart-sf-sapi/issues",
+      "fismaLevel": "",
+      "group": "Enterprise CMCS",
+      "homepageURL": "",
+      "laborHours": 3416,
+      "languages": [
+        "HCL"
+      ],
+      "localisation": false,
+      "longDescription": "Repository for the CMS/CMCS MAC Suite SMART Salesforce system API. The documented service exposes Salesforce CRUD operations to the OneMAC SMART process API and supports SMART SPA identifier generation. The main branch includes documentation, environment-specific delivery workflows, and runner infrastructure configuration.",
+      "maintenance": "",
+      "maturityModelTier": 0,
+      "name": "macsuite-smart-sf-sapi",
+      "organization": "Centers for Medicare \u0026 Medicaid Services",
+      "partners": [],
+      "permissions": {
+        "exemptionText": "",
+        "licenses": [
+          {
+            "URL": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+            "name": "CC0-1.0"
+          }
+        ],
+        "usageType": "openSource"
+      },
+      "platforms": [
+        "linux",
+        "macOS",
+        "windows"
+      ],
+      "projects": [
+        "MAC Suite",
+        "OneMAC",
+        "SMART"
+      ],
+      "relatedCode": [],
+      "repositoryHost": "github.com/Enterprise-CMCS",
+      "repositoryType": "application",
+      "repositoryURL": "https://github.com/Enterprise-CMCS/macsuite-smart-sf-sapi",
+      "repositoryVisibility": "private",
+      "reuseFrequency": {
+        "clones": 0,
+        "forks": 0
+      },
+      "reusedCode": [],
+      "softwareType": "standalone/backend",
+      "status": "Development",
+      "subsetInHealthcare": [
+        "Operational",
+        "Medicaid"
+      ],
+      "systems": [
+        "SMART Salesforce",
+        "OneMAC",
+        "MuleSoft CloudHub"
+      ],
+      "tags": [
+        "cms",
+        "medicaid",
+        "macsuite",
+        "smart",
+        "mulesoft",
+        "integration",
+        "system-api",
+        "salesforce"
+      ],
+      "userInput": false,
+      "userType": [
+        "Government"
+      ],
+      "vcs": "git",
+      "version": ""
     },
     {
       "AIUseCaseID": "0",
